@@ -1,43 +1,42 @@
 /**
- * Design tokens for dumont-design.
- * Anthropic Claude Design aesthetic: warm cream surfaces, serif display type,
- * terracotta accent, editorial warmth meets technical precision.
+ * Design tokens for Dumont Design.
+ * Dumont brand: Navy #17355a / Teal #41b8b0 palette, DM Sans typography.
  * All values are CSS custom properties — never hardcode.
  */
 
 :root {
-  /* Surface — warm cream (Anthropic signature) */
-  --color-background: oklch(0.98 0.012 80); /* #FAF7F3 cream */
-  --color-background-secondary: oklch(0.96 0.015 75);
-  --color-surface: oklch(0.99 0.008 80);
-  --color-surface-hover: oklch(0.96 0.015 75);
-  --color-surface-active: oklch(0.94 0.018 72);
-  --color-surface-muted: oklch(0.96 0.015 75);
+  /* Surface — light neutral */
+  --color-background: oklch(0.98 0.004 220); /* near-white, cool tint */
+  --color-background-secondary: oklch(0.96 0.005 220);
+  --color-surface: oklch(0.99 0.002 220);
+  --color-surface-hover: oklch(0.96 0.005 220);
+  --color-surface-active: oklch(0.94 0.007 220);
+  --color-surface-muted: oklch(0.96 0.005 220);
   /* alias used by some components */
-  --color-surface-elevated: oklch(0.99 0.008 80);
+  --color-surface-elevated: oklch(0.99 0.002 220);
   /* Artifact iframe background — user-generated content defaults to white in
      both themes; artifacts ship their own styles and should not inherit app theme. */
   --color-artifact-bg: #ffffff;
 
   /* Border */
-  --color-border: oklch(0.88 0.012 70);
-  --color-border-muted: oklch(0.91 0.01 72);
-  --color-border-subtle: oklch(0.94 0.008 74);
-  --color-border-strong: oklch(0.78 0.015 65);
+  --color-border: oklch(0.88 0.008 220);
+  --color-border-muted: oklch(0.91 0.006 220);
+  --color-border-subtle: oklch(0.94 0.004 220);
+  --color-border-strong: oklch(0.78 0.01 220);
 
-  /* Accent — warm Anthropic terracotta */
-  --color-accent: oklch(0.62 0.16 35); /* ~ #C76D54 */
-  --color-accent-hover: oklch(0.56 0.18 35);
-  --color-accent-muted: oklch(0.91 0.04 40);
-  --color-accent-soft: oklch(0.95 0.02 40 / 0.5);
+  /* Accent — Dumont Teal #41b8b0 */
+  --color-accent: oklch(0.70 0.11 192); /* #41b8b0 teal */
+  --color-accent-hover: oklch(0.64 0.12 192);
+  --color-accent-muted: oklch(0.93 0.04 192);
+  --color-accent-soft: oklch(0.93 0.04 192 / 0.5);
   --color-accent-tint: color-mix(in srgb, var(--color-accent) 4%, var(--color-surface));
-  --color-focus-ring: oklch(0.62 0.16 35 / 0.3);
+  --color-focus-ring: oklch(0.70 0.11 192 / 0.35);
   --color-on-accent: oklch(0.99 0 0);
 
   /* Text */
-  --color-text-primary: oklch(0.22 0.025 50); /* warm dark brown */
-  --color-text-secondary: oklch(0.5 0.02 55);
-  --color-text-muted: oklch(0.65 0.015 58);
+  --color-text-primary: oklch(0.18 0.05 240); /* Dumont Navy #17355a */
+  --color-text-secondary: oklch(0.42 0.04 235);
+  --color-text-muted: oklch(0.58 0.02 230);
 
   /* Semantic */
   --color-success: #4f7a52;
@@ -56,10 +55,10 @@
   --shadow-elevated: 0 2px 4px oklch(0.3 0.02 45 / 0.05), 0 12px 32px oklch(0.3 0.02 45 / 0.1);
   --shadow-inset-soft: inset 0 0 0 1px var(--color-border-subtle);
 
-  /* Typography — Anthropic-inspired stack */
-  --font-display: "Fraunces Variable", "Times New Roman", serif;
-  --font-sans: "Geist Variable", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  /* Typography — Dumont brand stack */
+  --font-display: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
 
   /* Extended type scale */
   --font-size-display-2xl: 48px;
@@ -194,13 +193,13 @@
   --transition-fast: all var(--duration-fast) var(--ease-out);
 }
 
-/* Display headings use Fraunces */
+/* Headings use DM Sans semibold */
 h1,
 h2,
 h3,
 .display {
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 /* Monospaced numbers and code */
@@ -214,32 +213,33 @@ pre,
 }
 
 .dark {
-  /* Warm dark — not blue-black */
-  --color-background: oklch(0.18 0.015 50);
-  --color-background-secondary: oklch(0.22 0.015 50);
-  --color-surface: oklch(0.22 0.015 50);
-  --color-surface-hover: oklch(0.26 0.018 50);
-  --color-surface-active: oklch(0.29 0.018 50);
-  --color-surface-muted: oklch(0.22 0.015 50);
-  --color-surface-elevated: oklch(0.26 0.018 50);
+  /* Dumont dark — deep navy-based */
+  --color-background: oklch(0.16 0.03 240); /* deep navy dark */
+  --color-background-secondary: oklch(0.20 0.03 240);
+  --color-surface: oklch(0.20 0.03 240);
+  --color-surface-hover: oklch(0.24 0.03 240);
+  --color-surface-active: oklch(0.27 0.03 240);
+  --color-surface-muted: oklch(0.20 0.03 240);
+  --color-surface-elevated: oklch(0.24 0.03 240);
   --color-artifact-bg: #ffffff;
 
-  --color-border: oklch(0.3 0.012 50);
-  --color-border-muted: oklch(0.27 0.01 50);
-  --color-border-subtle: oklch(0.24 0.01 50);
-  --color-border-strong: oklch(0.4 0.015 55);
+  --color-border: oklch(0.30 0.025 240);
+  --color-border-muted: oklch(0.27 0.02 240);
+  --color-border-subtle: oklch(0.24 0.015 240);
+  --color-border-strong: oklch(0.40 0.03 240);
 
-  --color-accent: oklch(0.68 0.16 35);
-  --color-accent-hover: oklch(0.74 0.16 35);
-  --color-accent-muted: oklch(0.28 0.06 35);
-  --color-accent-soft: oklch(0.68 0.16 35 / 0.12);
+  /* Accent — slightly lighter teal for dark mode */
+  --color-accent: oklch(0.74 0.11 192);
+  --color-accent-hover: oklch(0.80 0.11 192);
+  --color-accent-muted: oklch(0.26 0.06 192);
+  --color-accent-soft: oklch(0.74 0.11 192 / 0.15);
   --color-accent-tint: color-mix(in srgb, var(--color-accent) 8%, var(--color-surface));
-  --color-focus-ring: oklch(0.68 0.16 35 / 0.35);
-  --color-on-accent: oklch(0.18 0.015 50);
+  --color-focus-ring: oklch(0.74 0.11 192 / 0.4);
+  --color-on-accent: oklch(0.16 0.03 240);
 
-  --color-text-primary: oklch(0.95 0.01 70); /* warm off-white */
-  --color-text-secondary: oklch(0.7 0.015 60);
-  --color-text-muted: oklch(0.55 0.012 58);
+  --color-text-primary: oklch(0.96 0.005 220); /* near-white */
+  --color-text-secondary: oklch(0.70 0.015 225);
+  --color-text-muted: oklch(0.55 0.01 225);
 
   --color-success: #6b9c6e;
   --color-warning: #d4a04a;
