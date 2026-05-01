@@ -1,5 +1,5 @@
-import { useT } from '@open-codesign/i18n';
-import { Button } from '@open-codesign/ui';
+import { useT } from '@dumont-design/i18n';
+import { Button } from '@dumont-design/ui';
 import { AlertTriangle, Copy, RotateCw } from 'lucide-react';
 import { useState } from 'react';
 

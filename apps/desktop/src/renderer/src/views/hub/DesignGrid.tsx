@@ -1,5 +1,5 @@
-import { useT } from '@open-codesign/i18n';
-import type { Design } from '@open-codesign/shared';
+import { useT } from '@dumont-design/i18n';
+import type { Design } from '@dumont-design/shared';
 import { FileText, MoreHorizontal, Pencil, Trash2 } from 'lucide-react';
 import { type MouseEvent, useEffect, useState } from 'react';
 import { useCodesignStore } from '../../store';

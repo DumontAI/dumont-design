@@ -29,8 +29,8 @@ import {
   type AgentTool,
 } from '@mariozechner/pi-agent-core';
 import type { Message as PiAiMessage, Model as PiAiModel } from '@mariozechner/pi-ai';
-import { type ArtifactEvent, createArtifactParser } from '@open-codesign/artifacts';
-import type { RetryDecision, RetryReason } from '@open-codesign/providers';
+import { type ArtifactEvent, createArtifactParser } from '@dumont-design/artifacts';
+import type { RetryDecision, RetryReason } from '@dumont-design/providers';
 import {
   classifyError,
   claudeCodeIdentityHeaders,
@@ -38,7 +38,7 @@ import {
   looksLikeClaudeOAuthToken,
   shouldForceClaudeCodeIdentity,
   withBackoff,
-} from '@open-codesign/providers';
+} from '@dumont-design/providers';
 import {
   type Artifact,
   type ChatMessage,
@@ -49,7 +49,7 @@ import {
   type StoredDesignSystem,
   type WireApi,
   canonicalBaseUrl,
-} from '@open-codesign/shared';
+} from '@dumont-design/shared';
 import type { TSchema } from '@sinclair/typebox';
 import { buildTransformContext } from './context-prune.js';
 import { remapProviderError } from './errors.js';
@@ -331,7 +331,7 @@ async function collectSkills(
   const start = Date.now();
   try {
     const { loadBuiltinSkills } = await import('./skills/loader.js');
-    const { filterActive, formatSkillsForPrompt } = await import('@open-codesign/providers');
+    const { filterActive, formatSkillsForPrompt } = await import('@dumont-design/providers');
     const skills = await loadBuiltinSkills();
     const active = filterActive(skills, providerId);
     const blobs = formatSkillsForPrompt(active);

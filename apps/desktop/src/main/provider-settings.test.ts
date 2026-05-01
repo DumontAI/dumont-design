@@ -3,7 +3,7 @@ import {
   CodesignError,
   type Config,
   hydrateConfig,
-} from '@open-codesign/shared';
+} from '@dumont-design/shared';
 import { describe, expect, it } from 'vitest';
 import {
   assertProviderHasStoredSecret,
@@ -20,9 +20,9 @@ function makeCfg(input: {
   modelPrimary: string;
   secrets?: Record<string, { ciphertext: string }>;
   baseUrls?: Record<string, string>;
-  providers?: Record<string, import('@open-codesign/shared').ProviderEntry>;
+  providers?: Record<string, import('@dumont-design/shared').ProviderEntry>;
 }): Config {
-  const providers: Record<string, import('@open-codesign/shared').ProviderEntry> = {
+  const providers: Record<string, import('@dumont-design/shared').ProviderEntry> = {
     anthropic: {
       id: 'anthropic',
       name: 'Anthropic Claude',

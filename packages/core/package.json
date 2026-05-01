@@ -1,5 +1,5 @@
 {
-  "name": "@open-codesign/core",
+  "name": "@dumont-design/core",
   "version": "0.1.4",
   "private": true,
   "type": "module",
@@ -15,9 +15,9 @@
   "dependencies": {
     "@mariozechner/pi-agent-core": "^0.70.2",
     "@mariozechner/pi-ai": "^0.70.2",
-    "@open-codesign/artifacts": "workspace:*",
-    "@open-codesign/providers": "workspace:*",
-    "@open-codesign/shared": "workspace:*",
+    "@dumont-design/artifacts": "workspace:*",
+    "@dumont-design/providers": "workspace:*",
+    "@dumont-design/shared": "workspace:*",
     "@sinclair/typebox": "^0.34.49"
   },
   "devDependencies": {

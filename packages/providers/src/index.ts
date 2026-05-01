@@ -13,7 +13,7 @@ import {
   type ModelRef,
   type ProviderCapabilities,
   type WireApi,
-} from '@open-codesign/shared';
+} from '@dumont-design/shared';
 import {
   claudeCodeIdentityHeaders,
   looksLikeClaudeOAuthToken,

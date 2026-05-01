@@ -3,7 +3,7 @@ import {
   IMAGE_GENERATION_SCHEMA_VERSION,
   type ProviderEntry,
   hydrateConfig,
-} from '@open-codesign/shared';
+} from '@dumont-design/shared';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   imageSettingsToView,

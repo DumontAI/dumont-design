@@ -1,4 +1,4 @@
-import { i18n } from '@open-codesign/i18n';
+import { i18n } from '@dumont-design/i18n';
 import type {
   ChatAppendInput,
   ChatMessage,
@@ -18,9 +18,9 @@ import type {
   ReportEventResult,
   ReportableError,
   SelectedElement,
-} from '@open-codesign/shared';
-import { diagnoseGenerateFailure } from '@open-codesign/shared';
-import { computeFingerprint } from '@open-codesign/shared/fingerprint';
+} from '@dumont-design/shared';
+import { diagnoseGenerateFailure } from '@dumont-design/shared';
+import { computeFingerprint } from '@dumont-design/shared/fingerprint';
 import { create } from 'zustand';
 import type { StoreApi } from 'zustand';
 import type { CodesignApi, ExportFormat } from '../../preload/index';

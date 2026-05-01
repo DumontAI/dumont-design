@@ -14,14 +14,14 @@
  */
 
 import type { AgentEvent, AgentMessage, AgentOptions } from '@mariozechner/pi-agent-core';
-import type { ModelRef } from '@open-codesign/shared';
+import type { ModelRef } from '@dumont-design/shared';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const completeMock = vi.fn();
 
-vi.mock('@open-codesign/providers', async () => {
-  const actual = await vi.importActual<typeof import('@open-codesign/providers')>(
-    '@open-codesign/providers',
+vi.mock('@dumont-design/providers', async () => {
+  const actual = await vi.importActual<typeof import('@dumont-design/providers')>(
+    '@dumont-design/providers',
   );
   return {
     ...actual,

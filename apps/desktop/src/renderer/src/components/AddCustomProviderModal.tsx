@@ -1,6 +1,6 @@
-import { useT } from '@open-codesign/i18n';
-import { type WireApi, canonicalBaseUrl, detectWireFromBaseUrl } from '@open-codesign/shared';
-import { Button } from '@open-codesign/ui';
+import { useT } from '@dumont-design/i18n';
+import { type WireApi, canonicalBaseUrl, detectWireFromBaseUrl } from '@dumont-design/shared';
+import { Button } from '@dumont-design/ui';
 import { AlertCircle, Check, CheckCircle, Loader2, X } from 'lucide-react';
 import { useRef, useState } from 'react';
 

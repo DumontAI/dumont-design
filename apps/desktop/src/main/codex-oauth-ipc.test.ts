@@ -75,9 +75,9 @@ const startCallbackServerMock = vi.fn(async () => ({
 }));
 const exchangeCodeMock = vi.fn();
 
-vi.mock('@open-codesign/providers/codex', async () => {
-  const actual = await vi.importActual<typeof import('@open-codesign/providers/codex')>(
-    '@open-codesign/providers/codex',
+vi.mock('@dumont-design/providers/codex', async () => {
+  const actual = await vi.importActual<typeof import('@dumont-design/providers/codex')>(
+    '@dumont-design/providers/codex',
   );
   return {
     ...actual,
