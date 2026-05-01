@@ -4,13 +4,13 @@ Users install with:
 
 ```sh
 brew tap opencoworkai/tap
-brew install --cask open-codesign
+brew install --cask dumont-design
 ```
 
 ## One-time tap setup
 
-1. Create a public repo `OpenCoworkAI/homebrew-tap`.
-2. Seed it with this cask (copy `open-codesign.rb` into the repo's `Casks/` directory after filling in real SHA256 values from the v0.1.2 release).
+1. Create a public repo `DumontAI/homebrew-tap`.
+2. Seed it with this cask (copy `dumont-design.rb` into the repo's `Casks/` directory after filling in real SHA256 values from the v0.1.2 release).
 3. Store a fine-scoped PAT as the `HOMEBREW_TAP_TOKEN` repo secret with `contents:write` on the tap repo.
 4. Re-enable the `homebrew` job in `.github/workflows/release.yml` (commented out until the tap exists).
 

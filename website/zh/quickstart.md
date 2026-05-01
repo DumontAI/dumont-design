@@ -1,11 +1,11 @@
 ---
 title: 快速开始
-description: 90 秒在 macOS / Windows / Linux 上跑通 Open CoDesign，渲染第一个 AI 生成原型。
+description: 90 秒在 macOS / Windows / Linux 上跑通 Dumont Design，渲染第一个 AI 生成原型。
 ---
 
 # 快速开始
 
-三步让 Open CoDesign 在你的电脑上跑起来。
+三步让 Dumont Design 在你的电脑上跑起来。
 
 ## 1. 安装
 
@@ -13,32 +13,32 @@ description: 90 秒在 macOS / Windows / Linux 上跑通 Open CoDesign，渲染�
 
 ```sh
 # macOS
-brew install --cask opencoworkai/tap/open-codesign
+brew install --cask opencoworkai/tap/dumont-design
 
 # Windows — Scoop
-scoop bucket add opencoworkai https://github.com/OpenCoworkAI/scoop-bucket
-scoop install open-codesign
+scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket
+scoop install dumont-design
 
 # Windows — winget（等 microsoft/winget-pkgs#363055 合并）
-winget install OpenCoworkAI.OpenCoDesign
+winget install DumontAI.OpenCoDesign
 ```
 
 ### 或者直接下载
 
-从 [GitHub Releases](https://github.com/OpenCoworkAI/open-codesign/releases) 挑对应平台：
+从 [GitHub Releases](https://github.com/DumontAI/dumont-design/releases) 挑对应平台：
 
 | 平台 | 文件 |
 |---|---|
-| macOS（Apple Silicon）| `open-codesign-*-arm64.dmg` |
-| macOS（Intel）| `open-codesign-*-x64.dmg` |
-| Windows（x64）| `open-codesign-*-x64-setup.exe` |
-| Windows（ARM64）| `open-codesign-*-arm64-setup.exe` |
-| Linux（AppImage） | `open-codesign-*-x64.AppImage` |
-| Linux（Debian/Ubuntu） | `open-codesign-*-x64.deb` |
-| Linux（Fedora/RHEL） | `open-codesign-*-x64.rpm` |
+| macOS（Apple Silicon）| `dumont-design-*-arm64.dmg` |
+| macOS（Intel）| `dumont-design-*-x64.dmg` |
+| Windows（x64）| `dumont-design-*-x64-setup.exe` |
+| Windows（ARM64）| `dumont-design-*-arm64-setup.exe` |
+| Linux（AppImage） | `dumont-design-*-x64.AppImage` |
+| Linux（Debian/Ubuntu） | `dumont-design-*-x64.deb` |
+| Linux（Fedora/RHEL） | `dumont-design-*-x64.rpm` |
 
 ::: tip v0.1 说明
-v0.1 安装包未签名。**macOS Sequoia 15+**：右键 → 打开 已绕不过 Gatekeeper，装完跑一次 `xattr -cr "/Applications/Open CoDesign.app"`（0.1.2 及之前路径是 `/Applications/open-codesign.app`）。**Windows**：SmartScreen → 更多信息 → 仍要运行。希望已验证的构建？从源码自行编译，参见[架构](../architecture)。
+v0.1 安装包未签名。**macOS Sequoia 15+**：右键 → 打开 已绕不过 Gatekeeper，装完跑一次 `xattr -cr "/Applications/Dumont Design.app"`（0.1.2 及之前路径是 `/Applications/dumont-design.app`）。**Windows**：SmartScreen → 更多信息 → 仍要运行。希望已验证的构建？从源码自行编译，参见[架构](../architecture)。
 :::
 
 ## 2. 添加 provider
@@ -49,7 +49,7 @@ v0.1 安装包未签名。**macOS Sequoia 15+**：右键 → 打开 已绕不过
 - **手动添加** — 粘贴任意 API Key，provider 根据前缀自动识别（`sk-ant-…` → Anthropic，`sk-…` → OpenAI，等等）。
 - **Keyless** — IP 白名单代理（企业网关、本地 Ollama），Key 留空即可。
 
-开箱支持：Anthropic Claude、OpenAI GPT、Google Gemini、DeepSeek、OpenRouter、SiliconFlow、本地 Ollama，以及任何 OpenAI 兼容端点。凭证通过 Electron `safeStorage` 加密存储于 `~/.config/open-codesign/config.toml`，不会上传。
+开箱支持：Anthropic Claude、OpenAI GPT、Google Gemini、DeepSeek、OpenRouter、SiliconFlow、本地 Ollama，以及任何 OpenAI 兼容端点。凭证通过 Electron `safeStorage` 加密存储于 `~/.config/dumont-design/config.toml`，不会上传。
 
 ## 3. 输入第一条提示
 
@@ -65,8 +65,8 @@ v0.1 安装包未签名。**macOS Sequoia 15+**：右键 → 打开 已绕不过
 ## 从源码构建
 
 ```bash
-git clone https://github.com/OpenCoworkAI/open-codesign.git
-cd open-codesign
+git clone https://github.com/DumontAI/dumont-design.git
+cd dumont-design
 pnpm install
 pnpm dev
 ```
@@ -77,4 +77,4 @@ pnpm dev
 
 - [架构](../architecture) — 包如何组合。
 - [路线图](../roadmap) — 按版本规划。
-- [GitHub Issues](https://github.com/OpenCoworkAI/open-codesign/issues) — 报 bug 或提需求。
+- [GitHub Issues](https://github.com/DumontAI/dumont-design/issues) — 报 bug 或提需求。

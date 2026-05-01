@@ -1,7 +1,7 @@
 ---
-'@open-codesign/desktop': minor
-'@open-codesign/core': minor
-'@open-codesign/shared': patch
+'@dumont-design/desktop': minor
+'@dumont-design/core': minor
+'@dumont-design/shared': patch
 ---
 
 feat: structured logging foundation

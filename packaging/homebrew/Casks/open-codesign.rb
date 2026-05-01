@@ -1,20 +1,20 @@
-cask "open-codesign" do
+cask "dumont-design" do
   version "0.1.3"
 
   on_arm do
-    url "https://github.com/OpenCoworkAI/open-codesign/releases/download/v#{version}/open-codesign-#{version}-arm64.dmg",
-        verified: "github.com/OpenCoworkAI/open-codesign/"
+    url "https://github.com/DumontAI/dumont-design/releases/download/v#{version}/dumont-design-#{version}-arm64.dmg",
+        verified: "github.com/DumontAI/dumont-design/"
     sha256 "dc2997ad9e283d9f11320501f84dca9d56e9c9ec96b84d90a84160e71e20b34b"
   end
   on_intel do
-    url "https://github.com/OpenCoworkAI/open-codesign/releases/download/v#{version}/open-codesign-#{version}-x64.dmg",
-        verified: "github.com/OpenCoworkAI/open-codesign/"
+    url "https://github.com/DumontAI/dumont-design/releases/download/v#{version}/dumont-design-#{version}-x64.dmg",
+        verified: "github.com/DumontAI/dumont-design/"
     sha256 "9498c7cd2c412b67ffdc2b0daa5812c78e77d624365cd08ca9a41a7b0730d83d"
   end
 
-  name "Open CoDesign"
+  name "Dumont Design"
   desc "Open-source desktop AI design tool — prompt to prototype, BYOK, local-first"
-  homepage "https://opencoworkai.github.io/open-codesign/"
+  homepage "https://getdumont.ai/"
 
   livecheck do
     url :url
@@ -24,7 +24,7 @@ cask "open-codesign" do
   auto_updates false
   depends_on macos: ">= :big_sur"
 
-  app "Open CoDesign.app"
+  app "Dumont Design.app"
 
   # Unsigned build — macOS will refuse the first launch with a generic
   # "damaged, move to Trash" dialog. Code-signing + notarization is on the
@@ -33,15 +33,15 @@ cask "open-codesign" do
     #{token} is not yet notarized. On first launch macOS may refuse to open
     it. To bypass, either right-click the app and choose Open, or run:
 
-      xattr -d com.apple.quarantine /Applications/Open CoDesign.app
+      xattr -d com.apple.quarantine /Applications/Dumont Design.app
 
     You only need to do this once per install/update.
   EOS
 
   zap trash: [
-    "~/Library/Application Support/open-codesign",
+    "~/Library/Application Support/dumont-design",
     "~/Library/Preferences/ai.opencowork.codesign.plist",
-    "~/Library/Logs/open-codesign",
+    "~/Library/Logs/dumont-design",
     "~/Library/Saved Application State/ai.opencowork.codesign.savedState",
   ]
 end

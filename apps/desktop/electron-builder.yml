@@ -28,7 +28,7 @@ mac:
       arch: [arm64, x64]
 dmg:
   # Custom window layout guides users to drag the app into /Applications.
-  # Running Open CoDesign from a mounted DMG instead of /Applications
+  # Running Dumont Design from a mounted DMG instead of /Applications
   # breaks (1) the auto-update code path (read-only volume can't receive
   # electron-updater's staged binary), and (2) XDG-style user-data-dir
   # resolution (Electron falls back to a path inside the mounted image
@@ -59,18 +59,18 @@ nsis:
 linux:
   icon: resources/icon.png
   # `executableName` controls the binary name AND the deb/rpm package name.
-  # Without it electron-builder falls back to `productName` ("Open CoDesign"),
+  # Without it electron-builder falls back to `productName` ("Dumont Design"),
   # which rpmbuild rejects because RPM package names can't contain spaces or
-  # uppercase — the fpm invocation `--name Open CoDesign` gets shell-split
-  # into two args and the generated spec file ends up at "Open CoDesign.spec"
+  # uppercase — the fpm invocation `--name Dumont Design` gets shell-split
+  # into two args and the generated spec file ends up at "Dumont Design.spec"
   # which rpmbuild then refuses to read. Scoped to `linux.` so the macOS
-  # `.app` bundle and Windows `.exe` keep their pretty "Open CoDesign" name.
+  # `.app` bundle and Windows `.exe` keep their pretty "Dumont Design" name.
   executableName: dumont-design
   # `maintainer`, `vendor`, `synopsis`, and `description` are REQUIRED metadata
   # for deb/rpm. electron-builder falls back to `author@noreply.github.com` and
   # "Unknown" when they're missing, which causes lintian warnings and gets the
   # package rejected by strict apt mirrors. Values kept in sync with
-  # opencowork.ai's other published contacts (security@, conduct@).
+  # getdumont.ai's other published contacts (security@, conduct@).
   maintainer: Dumont Inc. <hello@getdumont.ai>
   vendor: Dumont Inc.
   # `synopsis` is the deb `Description:` one-liner and the rpm `Summary:`
@@ -102,9 +102,9 @@ snap:
   grade: stable
   confinement: strict
   summary: Prompt → polished HTML prototypes, slide decks, and marketing assets.
-# electron-builder defaults fpm's `--name` arg to productName ("Open CoDesign"),
+# electron-builder defaults fpm's `--name` arg to productName ("Dumont Design"),
 # which rpmbuild rejects outright (spaces + uppercase are forbidden in RPM
-# package names) and which makes `Package: Open CoDesign` in the deb control
+# package names) and which makes `Package: Dumont Design` in the deb control
 # file — lintian trips on both. `linux.executableName` fixes binary / desktop
 # file / icon names but NOT the fpm --name, so we override that explicitly
 # here. Passing --name last in the fpm arg list makes it win argparse.

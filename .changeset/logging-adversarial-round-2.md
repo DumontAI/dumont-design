@@ -1,7 +1,7 @@
 ---
-'@open-codesign/desktop': patch
-'@open-codesign/shared': patch
-'@open-codesign/i18n': patch
+'@dumont-design/desktop': patch
+'@dumont-design/shared': patch
+'@dumont-design/i18n': patch
 ---
 
 fix: adversarial review round 2 — close remaining CRITICAL / HIGH privacy gaps

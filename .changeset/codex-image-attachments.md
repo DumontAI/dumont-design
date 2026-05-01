@@ -1,6 +1,6 @@
 ---
-'@open-codesign/desktop': patch
-'@open-codesign/core': patch
+'@dumont-design/desktop': patch
+'@dumont-design/core': patch
 ---
 
 fix: send attached screenshots to ChatGPT Codex as image inputs

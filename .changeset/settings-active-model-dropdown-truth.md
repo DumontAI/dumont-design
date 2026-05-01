@@ -1,6 +1,6 @@
 ---
-'@open-codesign/desktop': patch
-'@open-codesign/i18n': patch
+'@dumont-design/desktop': patch
+'@dumont-design/i18n': patch
 ---
 
 fix(renderer): Settings active-provider card no longer misrepresents the current model

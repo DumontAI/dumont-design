@@ -1,7 +1,7 @@
 ---
-'@open-codesign/desktop': minor
-'@open-codesign/shared': minor
-'@open-codesign/i18n': minor
+'@dumont-design/desktop': minor
+'@dumont-design/shared': minor
+'@dumont-design/i18n': minor
 ---
 
 feat: diagnostics panel + Report bug flow + i18n error codes

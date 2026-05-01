@@ -1,6 +1,6 @@
 ---
-'@open-codesign/desktop': patch
-'@open-codesign/i18n': patch
+'@dumont-design/desktop': patch
+'@dumont-design/i18n': patch
 ---
 
 feat(ui): search input in model switcher dropdown

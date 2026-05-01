@@ -33,7 +33,7 @@ jobs:
   gate:
     name: Gate (lint · typecheck · test)
     runs-on: ubuntu-latest
-    if: github.repository == 'OpenCoworkAI/open-codesign'
+    if: github.repository == 'DumontAI/dumont-design'
     env:
       RELEASE_REF: ${{ github.event_name == 'push' && github.ref || format('refs/tags/{0}', inputs.tag) }}
     steps:
@@ -70,7 +70,7 @@ jobs:
   changelog:
     name: Build changelog
     runs-on: ubuntu-latest
-    if: github.repository == 'OpenCoworkAI/open-codesign'
+    if: github.repository == 'DumontAI/dumont-design'
     env:
       RELEASE_REF: ${{ github.event_name == 'push' && github.ref || format('refs/tags/{0}', inputs.tag) }}
     outputs:
@@ -185,7 +185,7 @@ jobs:
 
       # Build all workspace packages (turborepo respects dep graph)
       - name: Build workspace
-        run: pnpm --filter '!@open-codesign/desktop' -r build
+        run: pnpm --filter '!@dumont-design/desktop' -r build
 
       # Package the Electron app.
       # CSC_IDENTITY_AUTO_DISCOVERY=false: skip ad-hoc Mac signing prompt.
@@ -198,7 +198,7 @@ jobs:
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: pnpm --filter @open-codesign/desktop release
+        run: pnpm --filter @dumont-design/desktop release
 
       - name: Package desktop (mac, per-arch)
         if: runner.os == 'macOS'
@@ -206,8 +206,8 @@ jobs:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          pnpm --filter @open-codesign/desktop exec electron-vite build
-          pnpm --filter @open-codesign/desktop exec electron-builder --mac --${{ matrix.mac_arch }} --publish never
+          pnpm --filter @dumont-design/desktop exec electron-vite build
+          pnpm --filter @dumont-design/desktop exec electron-builder --mac --${{ matrix.mac_arch }} --publish never
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
@@ -260,7 +260,7 @@ jobs:
           sudo lxd init --auto
 
       - name: Build workspace
-        run: pnpm --filter '!@open-codesign/desktop' -r build
+        run: pnpm --filter '!@dumont-design/desktop' -r build
 
       - name: Package snap
         working-directory: apps/desktop
@@ -316,7 +316,7 @@ jobs:
         with:
           path: .
           format: cyclonedx-json
-          output-file: dist/open-codesign-${{ github.event_name == 'push' && github.ref_name || inputs.tag }}-sbom.cdx.json
+          output-file: dist/dumont-design-${{ github.event_name == 'push' && github.ref_name || inputs.tag }}-sbom.cdx.json
 
       - name: Generate SHA256SUMS.txt
         working-directory: dist
@@ -335,7 +335,7 @@ jobs:
           name: provenance
           path: |
             dist/SHA256SUMS.txt
-            dist/open-codesign-*-sbom.cdx.json
+            dist/dumont-design-*-sbom.cdx.json
           if-no-files-found: error
           retention-days: 7
 
@@ -436,7 +436,7 @@ jobs:
           git push origin HEAD:main
 
   # ------------------------------------------------------------------
-  # Homebrew Cask bump — opens a PR against OpenCoworkAI/homebrew-tap
+  # Homebrew Cask bump — opens a PR against DumontAI/homebrew-tap
   # with the new version + sha256 of the mac DMGs.
   # Skipped until HOMEBREW_TAP_TOKEN is set (see packaging/homebrew/README.md).
   # ------------------------------------------------------------------
@@ -462,8 +462,8 @@ jobs:
         uses: macauley/action-homebrew-bump-cask@v1
         with:
           token: ${{ secrets.HOMEBREW_TAP_TOKEN }}
-          tap: OpenCoworkAI/homebrew-tap
-          cask: open-codesign
+          tap: DumontAI/homebrew-tap
+          cask: dumont-design
           tag: ${{ github.ref_name }}
           force: false
 
@@ -494,6 +494,6 @@ jobs:
         # TODO: pin to commit SHA when flipping WINGET_PAT on (Scorecard).
         uses: vedantmgoyal9/winget-releaser@v2
         with:
-          identifier: OpenCoworkAI.OpenCoDesign
+          identifier: DumontAI.OpenCoDesign
           installers-regex: '-x64-setup\.exe$|-arm64-setup\.exe$'
           token: ${{ secrets.WINGET_PAT }}

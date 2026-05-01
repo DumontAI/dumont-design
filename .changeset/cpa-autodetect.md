@@ -1,6 +1,6 @@
 ---
-'@open-codesign/desktop': patch
-'@open-codesign/i18n': patch
+'@dumont-design/desktop': patch
+'@dumont-design/i18n': patch
 ---
 
 feat(settings): auto-detect running CLIProxyAPI and show import banner

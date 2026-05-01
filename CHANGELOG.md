@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Open CoDesign are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+All notable changes to Dumont Design are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [0.1.4] — 2026-04-23
 
@@ -58,11 +58,11 @@ Release pipeline:
 ### Install
 
 ```bash
-winget install OpenCoworkAI.OpenCoDesign           # Windows
-brew install --cask opencoworkai/tap/open-codesign # macOS
+winget install DumontAI.OpenCoDesign           # Windows
+brew install --cask opencoworkai/tap/dumont-design # macOS
 ```
 
-Or direct download from [GitHub Releases](https://github.com/OpenCoworkAI/open-codesign/releases/tag/v0.1.4).
+Or direct download from [GitHub Releases](https://github.com/DumontAI/dumont-design/releases/tag/v0.1.4).
 
 ---
 
@@ -154,5 +154,5 @@ First public release. Electron desktop app, GitHub releases for macOS (DMG), Win
 - Vitest for unit tests (~700 tests across 11 packages), Playwright for E2E
 - Sandboxed iframe renderer using esbuild-wasm + import maps
 
-[0.1.1]: https://github.com/OpenCoworkAI/open-codesign/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/OpenCoworkAI/open-codesign/releases/tag/v0.1.0
+[0.1.1]: https://github.com/DumontAI/dumont-design/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/DumontAI/dumont-design/releases/tag/v0.1.0

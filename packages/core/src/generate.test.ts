@@ -583,7 +583,7 @@ describe('generate()', () => {
     const system = messages[0];
     if (!system) throw new Error('expected system message');
     expect(system.role).toBe('system');
-    expect(system.content).toContain('open-codesign');
+    expect(system.content).toContain('dumont-design');
     expect(system.content).toContain('artifact');
   });
 
@@ -1292,7 +1292,7 @@ describe('applyComment()', () => {
 describe('composeSystemPrompt()', () => {
   it('create mode includes identity, workflow, and anti-slop sections', () => {
     const prompt = composeSystemPrompt({ mode: 'create' });
-    expect(prompt).toContain('open-codesign'); // identity
+    expect(prompt).toContain('dumont-design'); // identity
     expect(prompt).toContain('Design workflow'); // workflow
     expect(prompt).toContain('Visual taste guidelines'); // anti-slop
   });
@@ -1550,7 +1550,7 @@ describe('composeSystemPrompt() — progressive disclosure', () => {
   it('Layer 1 sections always present regardless of input', () => {
     for (const userPrompt of ['做个数据看板', 'iOS 移动端', '随便做点东西', '']) {
       const p = composeSystemPrompt({ mode: 'create', userPrompt });
-      expect(p, `identity missing for "${userPrompt}"`).toContain('open-codesign');
+      expect(p, `identity missing for "${userPrompt}"`).toContain('dumont-design');
       expect(p, `workflow missing for "${userPrompt}"`).toContain('Design workflow');
       expect(p, `output rules missing for "${userPrompt}"`).toContain('Output rules');
       expect(p, `safety missing for "${userPrompt}"`).toContain('Safety and scope');

@@ -1,4 +1,4 @@
-# Open CoDesign Issue Response Assistant
+# Dumont Design Issue Response Assistant
 
 Respond to newly opened GitHub issues with accurate, helpful initial responses.
 
@@ -19,11 +19,11 @@ gh issue view "$issue_number" -R "$repo" --json number,title,body,labels,author,
 Exit immediately if any:
 - Issue body is empty/whitespace only
 - Has label: `duplicate`, `spam`, or `bot-skip`
-- Already has a comment containing `*open-codesign Bot*`
+- Already has a comment containing `*dumont-design Bot*`
 
 ## Project Context
 
-Open CoDesign is an open-source AI design tool — Electron desktop app that turns prompts into HTML prototypes, slide decks, and marketing assets. Multi-model via `pi-ai`, BYOK, local-first.
+Dumont Design is an open-source AI design tool — Electron desktop app that turns prompts into HTML prototypes, slide decks, and marketing assets. Multi-model via `pi-ai`, BYOK, local-first.
 
 **Stack:** Electron desktop app, React, TypeScript, Vite, Tailwind v4, better-sqlite3, pnpm + Turborepo, Biome. Treat specific package versions as live facts: read `package.json`, workspace package manifests, `pnpm-lock.yaml`, and release metadata before making version-sensitive claims.
 
@@ -76,7 +76,7 @@ Public context: `README.md`, `CLAUDE.md`, `AGENTS.md` if present, package manife
 
 ---
 
-*open-codesign Bot*
+*dumont-design Bot*
 ```
 
 ## Post to GitHub (MANDATORY)

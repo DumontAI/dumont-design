@@ -1,4 +1,4 @@
-# Open CoDesign
+# Dumont Design
 
 **简体中文**: [README.zh-CN.md](./README.zh-CN.md)
 
@@ -6,27 +6,27 @@
 >
 > Turn prompts into polished artifacts — locally, openly, and with whichever model you already pay for.
 
-[Website](https://opencoworkai.github.io/open-codesign/) · [Quickstart](#quickstart) · [What's new](https://github.com/OpenCoworkAI/open-codesign/releases) · [Changelog](./CHANGELOG.md) · [Discussions](https://github.com/OpenCoworkAI/open-codesign/discussions) · [Docs](https://opencoworkai.github.io/open-codesign/quickstart) · [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md)
+[Website](https://getdumont.ai/) · [Quickstart](#quickstart) · [What's new](https://github.com/DumontAI/dumont-design/releases) · [Changelog](./CHANGELOG.md) · [Discussions](https://github.com/DumontAI/dumont-design/discussions) · [Docs](https://getdumont.ai/quickstart) · [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md)
 
-**Open-source alternative to:** [Claude Design](https://opencoworkai.github.io/open-codesign/claude-design-alternative) · [v0 by Vercel](https://opencoworkai.github.io/open-codesign/v0-alternative) · [Lovable](https://opencoworkai.github.io/open-codesign/lovable-alternative) · [Bolt.new](https://opencoworkai.github.io/open-codesign/bolt-alternative) · [Figma AI](https://opencoworkai.github.io/open-codesign/figma-ai-alternative)
+**Open-source alternative to:** [Claude Design](https://getdumont.ai/claude-design-alternative) · [v0 by Vercel](https://getdumont.ai/v0-alternative) · [Lovable](https://getdumont.ai/lovable-alternative) · [Bolt.new](https://getdumont.ai/bolt-alternative) · [Figma AI](https://getdumont.ai/figma-ai-alternative)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/product-hero.png" alt="Open CoDesign — prompt on the left, live artifact on the right" width="1000" />
+  <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/product-hero.png" alt="Dumont Design — prompt on the left, live artifact on the right" width="1000" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/OpenCoworkAI/open-codesign/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/OpenCoworkAI/open-codesign?label=release&color=c96442" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/DumontAI/dumont-design?label=release&color=c96442" /></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/actions"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/OpenCoworkAI/open-codesign/ci.yml?label=CI" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/OpenCoworkAI/open-codesign?style=social" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/actions"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/DumontAI/dumont-design/ci.yml?label=CI" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/DumontAI/dumont-design?style=social" /></a>
   <a href="#community"><img alt="WeChat Group" src="https://img.shields.io/badge/WeChat-Group-07C160?logo=wechat&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OpenCoworkAI/open-codesign/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/OpenCoworkAI/open-codesign?label=last%20commit&color=40b4a1" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/pulse"><img alt="Commit activity" src="https://img.shields.io/github/commit-activity/m/OpenCoworkAI/open-codesign?label=commits%2Fmonth" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/OpenCoworkAI/open-codesign" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/OpenCoworkAI/open-codesign/total?label=downloads&color=6c5ce7" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/DumontAI/dumont-design?label=last%20commit&color=40b4a1" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/pulse"><img alt="Commit activity" src="https://img.shields.io/github/commit-activity/m/DumontAI/dumont-design?label=commits%2Fmonth" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/DumontAI/dumont-design" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/DumontAI/dumont-design/total?label=downloads&color=6c5ce7" /></a>
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 - **v0.1.3** *(2026-04-21)* — Gemini `models/` prefix fix · OpenAI-compatible relay "instructions required" fix · third-party relay SSE-truncation hint
 - **v0.1.2** *(2026-04-21)* — Release pipeline · Homebrew / winget / Scoop packaging manifests
 
-[Full release history →](https://github.com/OpenCoworkAI/open-codesign/releases) · [Changelog →](./CHANGELOG.md)
+[Full release history →](https://github.com/DumontAI/dumont-design/releases) · [Changelog →](./CHANGELOG.md)
 
 ---
 
@@ -50,7 +50,7 @@
 
 Turn a prompt into a polished prototype, slide deck, or marketing asset, locally, with the model you already use.
 
-**Open CoDesign is the open-source Claude Design alternative** — built for people who want the speed of AI-native design tools without subscription lock-in, cloud-only workflows, or being forced onto a single provider. An MIT-licensed desktop app, local-first from day one, with BYOK for any model (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, Ollama, or any OpenAI-compatible endpoint). One-click import of your existing Claude Code or Codex API key gets you running in under 90 seconds.
+**Dumont Design is the open-source Claude Design alternative** — built for people who want the speed of AI-native design tools without subscription lock-in, cloud-only workflows, or being forced onto a single provider. An MIT-licensed desktop app, local-first from day one, with BYOK for any model (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, Ollama, or any OpenAI-compatible endpoint). One-click import of your existing Claude Code or Codex API key gets you running in under 90 seconds.
 
 ---
 
@@ -58,7 +58,7 @@ Turn a prompt into a polished prototype, slide deck, or marketing asset, locally
 
 From a blank prompt to a finished artifact, the agent plans, writes, self-checks, and ships something with hover states, tabs, and empty states already wired up:
 
-![Generate a design from scratch](https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/demos/generate-from-scratch.gif)
+![Generate a design from scratch](https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/demos/generate-from-scratch.gif)
 
 ---
 
@@ -71,11 +71,11 @@ From a blank prompt to a finished artifact, the agent plans, writes, self-checks
 
 ---
 
-## Why Open CoDesign?
+## Why Dumont Design?
 
 Open source, desktop-native, and built for people who do not want their design workflow locked to one model or one cloud.
 
-| | **Open CoDesign** | Claude Design | v0 by Vercel | Lovable |
+| | **Dumont Design** | Claude Design | v0 by Vercel | Lovable |
 |---|:---:|:---:|:---:|:---:|
 | Open source | ✅ MIT | ❌ Closed | ❌ Closed | ❌ Closed |
 | Desktop native | ✅ Electron | ❌ Web only | ❌ Web only | ❌ Web only |
@@ -94,28 +94,28 @@ Open source, desktop-native, and built for people who do not want their design w
 <table>
   <tr>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/comment-mode.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/comment-mode.png" alt="Click any element, leave a pin, let the model rewrite that region" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/comment-mode.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/comment-mode.png" alt="Click any element, leave a pin, let the model rewrite that region" />
       </a>
       <p><b>Comment, don’t retype.</b><br/>Click any element, drop a pin, and let the model rewrite only that region.</p>
     </td>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/tweaks-sliders.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/tweaks-sliders.png" alt="AI-emitted tweaks panel with color pickers and RGB inputs" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/tweaks-sliders.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/tweaks-sliders.png" alt="AI-emitted tweaks panel with color pickers and RGB inputs" />
       </a>
       <p><b>AI-tuned sliders.</b><br/>The model surfaces the parameters worth tweaking, so you can refine color, spacing, and typography without another full prompt.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/hub-your-designs.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/hub-your-designs.png" alt="Your Designs hub, filled with real generated artifacts" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/hub-your-designs.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/hub-your-designs.png" alt="Your Designs hub, filled with real generated artifacts" />
       </a>
       <p><b>Every iteration, kept.</b><br/>Designs are saved locally, with instant switching between recent versions.</p>
     </td>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/agent-panel.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/agent-panel.png" alt="Live agent panel showing todos and streaming tool calls" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/agent-panel.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/agent-panel.png" alt="Live agent panel showing todos and streaming tool calls" />
       </a>
       <p><b>Watch the agent work.</b><br/>Todos, tool calls, and live progress stay visible and interruptible throughout generation.</p>
     </td>
@@ -138,23 +138,23 @@ Open source, desktop-native, and built for people who do not want their design w
 
 ```bash
 # Windows
-winget install OpenCoworkAI.OpenCoDesign
+winget install DumontAI.OpenCoDesign
 
 # macOS
-brew install --cask opencoworkai/tap/open-codesign
+brew install --cask opencoworkai/tap/dumont-design
 ```
 
-**Or direct download** (v0.1.x) from [GitHub Releases](https://github.com/OpenCoworkAI/open-codesign/releases):
+**Or direct download** (v0.1.x) from [GitHub Releases](https://github.com/DumontAI/dumont-design/releases):
 
 | Platform | File |
 |---|---|
-| macOS (Apple Silicon) | `open-codesign-*-arm64.dmg` |
-| macOS (Intel) | `open-codesign-*-x64.dmg` |
-| Windows (x64) | `open-codesign-*-x64-setup.exe` |
-| Windows (ARM64) | `open-codesign-*-arm64-setup.exe` |
-| Linux (x64, AppImage) | `open-codesign-*-x64.AppImage` |
-| Linux (x64, Debian/Ubuntu) | `open-codesign-*-x64.deb` |
-| Linux (x64, Fedora/RHEL) | `open-codesign-*-x64.rpm` |
+| macOS (Apple Silicon) | `dumont-design-*-arm64.dmg` |
+| macOS (Intel) | `dumont-design-*-x64.dmg` |
+| Windows (x64) | `dumont-design-*-x64-setup.exe` |
+| Windows (ARM64) | `dumont-design-*-arm64-setup.exe` |
+| Linux (x64, AppImage) | `dumont-design-*-x64.AppImage` |
+| Linux (x64, Debian/Ubuntu) | `dumont-design-*-x64.deb` |
+| Linux (x64, Fedora/RHEL) | `dumont-design-*-x64.rpm` |
 
 Each release ships with `SHA256SUMS.txt` and a CycloneDX SBOM (`*-sbom.cdx.json`) so you can verify what you downloaded.
 
@@ -163,9 +163,9 @@ Each release ships with `SHA256SUMS.txt` and a CycloneDX SBOM (`*-sbom.cdx.json`
 
 | Manager | Command | Status |
 |---|---|---|
-| Scoop (Windows) | `scoop bucket add opencoworkai https://github.com/OpenCoworkAI/scoop-bucket && scoop install open-codesign` | 🟢 Live |
+| Scoop (Windows) | `scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket && scoop install dumont-design` | 🟢 Live |
 | Flathub (Linux) | `flatpak install flathub ai.opencowork.codesign` | ⏸ Deferred to v0.2 (needs signed build + AppStream metadata) |
-| Snap (Linux) | `snap install --dangerous open-codesign-*.snap` | 🟡 Attached to releases best-effort; Snap Store publish not yet wired |
+| Snap (Linux) | `snap install --dangerous dumont-design-*.snap` | 🟡 Attached to releases best-effort; Snap Store publish not yet wired |
 
 After each tag push, CI auto-syncs SHAs back into `packaging/` and (once the winget PR merges) auto-opens downstream bumps. Every `packaging/*/README.md` documents its own mirror flow.
 </details>
@@ -173,24 +173,24 @@ After each tag push, CI auto-syncs SHAs back into `packaging/` and (once the win
 > **v0.1 note:** installers are unsigned. On **macOS Sequoia 15+** right-click → Open no longer bypasses Gatekeeper, and "Open Anyway" in System Settings often fails. Reliable one-liner:
 >
 > ```sh
-> xattr -cr "/Applications/Open CoDesign.app"
+> xattr -cr "/Applications/Dumont Design.app"
 > ```
 >
-> Then double-click normally. (Older 0.1.x builds are installed as `/Applications/open-codesign.app`.)
+> Then double-click normally. (Older 0.1.x builds are installed as `/Applications/dumont-design.app`.)
 > On **Windows**: SmartScreen → More info → Run anyway.
 >
 > Want a verified build? Compile from source — see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ### 2. Add your API key
 
-On first launch, Open CoDesign opens the Settings page. Paste any supported provider key:
+On first launch, Dumont Design opens the Settings page. Paste any supported provider key:
 
 - Anthropic (`sk-ant-…`)
 - OpenAI (`sk-…`)
 - Google Gemini
 - Any OpenAI-compatible relay (OpenRouter, SiliconFlow, local Ollama)
 
-Credentials stay in `~/.config/open-codesign/config.toml` (file mode 0600, same convention as Claude Code, Codex, and `gh` CLI). Nothing leaves your machine unless your chosen model provider requires it.
+Credentials stay in `~/.config/dumont-design/config.toml` (file mode 0600, same convention as Claude Code, Codex, and `gh` CLI). Nothing leaves your machine unless your chosen model provider requires it.
 
 ### 3. Type your first prompt
 
@@ -202,13 +202,13 @@ Pick one of **fifteen built-in demos** — landing page, dashboard, pitch slide,
 
 Already using Claude Code or Codex? Your providers, models, and API keys import in one click, with no copy-paste and no need to re-enter settings:
 
-![Import from Claude Code or Codex in one click](https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/demos/claude-code-import.gif)
+![Import from Claude Code or Codex in one click](https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/demos/claude-code-import.gif)
 
 ---
 
 ## Built-in taste
 
-Generic AI tools tend to produce generic output. Open CoDesign ships with **twelve built-in design skill modules** — slide decks, dashboards, landing pages, SVG charts, glassmorphism, editorial typography, heroes, pricing, footers, chat UIs, data tables, and calendars — plus a built-in taste layer that steers the model toward considered typography, purposeful whitespace, and meaningful color.
+Generic AI tools tend to produce generic output. Dumont Design ships with **twelve built-in design skill modules** — slide decks, dashboards, landing pages, SVG charts, glassmorphism, editorial typography, heroes, pricing, footers, chat UIs, data tables, and calendars — plus a built-in taste layer that steers the model toward considered typography, purposeful whitespace, and meaningful color.
 
 Every skill is available in every generation. Before the model writes a line of CSS, it selects the skills that fit the brief and reasons through layout intent, design-system coherence, and contrast, bringing higher-quality design behavior to whichever model you choose.
 
@@ -260,10 +260,10 @@ Current release: v0.1.4. The next release theme is locked: **Agentic Design**.
 
 ### Next — v0.2.0 (Agentic Design)
 
-Expected in about a week. v0.2 turns Open CoDesign from a one-shot generator into a local design agent with a real workspace:
+Expected in about a week. v0.2 turns Dumont Design from a one-shot generator into a local design agent with a real workspace:
 
 - **Design as session** — every design is a pi session with JSONL history and a workspace folder on disk
-- **Permissioned agent loop** — pi built-ins for read, write, edit, bash, grep, find, and ls, gated by Open CoDesign's permission UI
+- **Permissioned agent loop** — pi built-ins for read, write, edit, bash, grep, find, and ls, gated by Dumont Design's permission UI
 - **Design tools on demand** — `ask`, `scaffold`, `skill`, `preview`, `gen_image`, `tweaks`, `todos`, and `done`
 - **`DESIGN.md` as shared memory** — brand tokens and design-system decisions become editable files, not model memory
 - **v0.1 migration path** — existing SQLite designs migrate into workspaces and session history
@@ -278,17 +278,17 @@ Expected in about a week. v0.2 turns Open CoDesign from a one-shot generator int
 - Code-signing (Apple ID + Authenticode) + opt-in auto-update — v0.5
 - Figma layer export — post-1.0
 
-Have a different priority in mind? [Open an issue](https://github.com/OpenCoworkAI/open-codesign/issues/new/choose) or 👍 an existing one — we do read them.
+Have a different priority in mind? [Open an issue](https://github.com/DumontAI/dumont-design/issues/new/choose) or 👍 an existing one — we do read them.
 
 ---
 
 ## Star History
 
 <p align="center">
-  <a href="https://star-history.com/#OpenCoworkAI/open-codesign&Date">
+  <a href="https://star-history.com/#DumontAI/dumont-design&Date">
     <img
       alt="Star History Chart"
-      src="https://api.star-history.com/image?repos=OpenCoworkAI/open-codesign&type=Date"
+      src="https://api.star-history.com/image?repos=DumontAI/dumont-design&type=Date"
       width="720"
     />
   </a>
@@ -306,22 +306,22 @@ Have a different priority in mind? [Open an issue](https://github.com/OpenCowork
 
 Found a bug or have a feature request?
 
-1. **Search** [existing issues](https://github.com/OpenCoworkAI/open-codesign/issues) first.
+1. **Search** [existing issues](https://github.com/DumontAI/dumont-design/issues) first.
 2. **Generate a diagnostics bundle** — Settings → Storage → Export diagnostics (API keys and prompts are redacted automatically).
-3. **Open a new issue** using our [bug report](https://github.com/OpenCoworkAI/open-codesign/issues/new?template=bug_report.yml) or [feature request](https://github.com/OpenCoworkAI/open-codesign/issues/new?template=feature_request.yml) template.
+3. **Open a new issue** using our [bug report](https://github.com/DumontAI/dumont-design/issues/new?template=bug_report.yml) or [feature request](https://github.com/DumontAI/dumont-design/issues/new?template=feature_request.yml) template.
 4. For security vulnerabilities, see [SECURITY.md](./SECURITY.md).
 
-## More from OpenCoworkAI 
+## More from DumontAI 
 
-If you like Open CoDesign, you may also want to check out our earlier project, [Open Cowork](https://github.com/OpenCoworkAI/open-cowork), an open-source AI agent desktop app for Windows and macOS with one-click install, multi-model support, sandbox isolation, and built-in skills.
+If you like Dumont Design, you may also want to check out our earlier project, [Open Cowork](https://github.com/DumontAI/open-cowork), an open-source AI agent desktop app for Windows and macOS with one-click install, multi-model support, sandbox isolation, and built-in skills.
 
 ## Community
 
-Open CoDesign first launched on the [LINUX DO](https://linux.do/) community — thanks to everyone there for the early feedback and discussion.
+Dumont Design first launched on the [LINUX DO](https://linux.do/) community — thanks to everyone there for the early feedback and discussion.
 
-- **[GitHub Discussions](https://github.com/OpenCoworkAI/open-codesign/discussions)** — share your designs in [Show & Tell](https://github.com/OpenCoworkAI/open-codesign/discussions/categories/show-and-tell), ask questions in [Q&A](https://github.com/OpenCoworkAI/open-codesign/discussions/categories/q-a), and propose features in [Ideas](https://github.com/OpenCoworkAI/open-codesign/discussions/categories/ideas).
+- **[GitHub Discussions](https://github.com/DumontAI/dumont-design/discussions)** — share your designs in [Show & Tell](https://github.com/DumontAI/dumont-design/discussions/categories/show-and-tell), ask questions in [Q&A](https://github.com/DumontAI/dumont-design/discussions/categories/q-a), and propose features in [Ideas](https://github.com/DumontAI/dumont-design/discussions/categories/ideas).
 - **[LINUX DO](https://linux.do/)** — Chinese-speaking discussion, use tips, and feedback (primary community).
-- **GitHub Issues** — [bug reports and reproducible problems](https://github.com/OpenCoworkAI/open-codesign/issues).
+- **GitHub Issues** — [bug reports and reproducible problems](https://github.com/DumontAI/dumont-design/issues).
 
 ### WeChat group
 
@@ -329,14 +329,14 @@ For Chinese-speaking users, we also keep a WeChat group for product updates, usa
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/community/wechat-group.jpg"
-    alt="Open CoDesign WeChat group QR code"
+    src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/community/wechat-group.jpg"
+    alt="Dumont Design WeChat group QR code"
     width="260"
   />
 </p>
 
 > ⚠️ The WeChat QR code rotates every 7 days and is currently valid until **May 4**.
-> If the code has expired, please leave a message in [GitHub Issues](https://github.com/OpenCoworkAI/open-codesign/issues) and we will refresh the image in-repo.
+> If the code has expired, please leave a message in [GitHub Issues](https://github.com/DumontAI/dumont-design/issues) and we will refresh the image in-repo.
 
 See also the Chinese README: [README.zh-CN.md#社群](./README.zh-CN.md#%E7%A4%BE%E7%BE%A4).
 
@@ -350,14 +350,14 @@ MIT — fork it, ship it, sell it. Third-party notices remain in [NOTICE](./NOTI
 
 ## Cite this project
 
-If you reference Open CoDesign in a paper, article, or product comparison, please cite the repository as:
+If you reference Dumont Design in a paper, article, or product comparison, please cite the repository as:
 
 ```bibtex
 @misc{open_codesign_github,
-  author       = {OpenCoworkAI Contributors},
-  title        = {Open CoDesign: An Open-Source Desktop AI Design Tool},
+  author       = {DumontAI Contributors},
+  title        = {Dumont Design: An Open-Source Desktop AI Design Tool},
   year         = {2026},
-  howpublished = {\url{https://github.com/OpenCoworkAI/open-codesign}},
+  howpublished = {\url{https://github.com/DumontAI/dumont-design}},
   note         = {GitHub repository}
 }
 ````

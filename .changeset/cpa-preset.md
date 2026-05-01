@@ -1,7 +1,7 @@
 ---
-'@open-codesign/desktop': minor
-'@open-codesign/shared': patch
-'@open-codesign/i18n': patch
+'@dumont-design/desktop': minor
+'@dumont-design/shared': patch
+'@dumont-design/i18n': patch
 ---
 
 feat(settings): add CLIProxyAPI preset quick-pick

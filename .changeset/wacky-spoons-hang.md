@@ -1,7 +1,7 @@
 ---
-'@open-codesign/desktop': minor
-'@open-codesign/shared': minor
-'@open-codesign/providers': patch
+'@dumont-design/desktop': minor
+'@dumont-design/shared': minor
+'@dumont-design/providers': patch
 ---
 
 feat(providers): first-class Ollama support + editable custom providers

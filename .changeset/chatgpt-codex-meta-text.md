@@ -1,5 +1,5 @@
 ---
-'@open-codesign/desktop': patch
+'@dumont-design/desktop': patch
 ---
 
 fix: keep chatgpt-codex meta replies as plain text

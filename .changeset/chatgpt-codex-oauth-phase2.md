@@ -1,9 +1,9 @@
 ---
-"@open-codesign/providers": minor
-"@open-codesign/desktop": minor
-"@open-codesign/shared": minor
-"@open-codesign/core": minor
-"@open-codesign/i18n": patch
+"@dumont-design/providers": minor
+"@dumont-design/desktop": minor
+"@dumont-design/shared": minor
+"@dumont-design/core": minor
+"@dumont-design/i18n": patch
 ---
 
 feat(codex): unify ChatGPT subscription path onto pi-ai's built-in openai-codex-responses wire

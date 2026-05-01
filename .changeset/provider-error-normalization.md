@@ -1,7 +1,7 @@
 ---
-'@open-codesign/providers': minor
-'@open-codesign/core': patch
-'@open-codesign/shared': patch
+'@dumont-design/providers': minor
+'@dumont-design/core': patch
+'@dumont-design/shared': patch
 ---
 
 feat: normalize provider errors into structured log events

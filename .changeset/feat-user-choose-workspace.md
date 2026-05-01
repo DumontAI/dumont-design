@@ -1,5 +1,5 @@
 ---
-'@open-codesign/desktop': minor
+'@dumont-design/desktop': minor
 ---
 
 feat(desktop): per-design workspace folder linking

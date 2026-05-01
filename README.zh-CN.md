@@ -1,30 +1,30 @@
-# Open CoDesign
+# Dumont Design
 
 **English**: [README.md](./README.md)
 
 > 你的提示词，你的模型，你的电脑。
 >
-> Open CoDesign 是一个开源、Local-first 的 AI 设计工具，可以把一句提示词直接变成精致的 HTML 原型、幻灯片和营销素材。
+> Dumont Design 是一个开源、Local-first 的 AI 设计工具，可以把一句提示词直接变成精致的 HTML 原型、幻灯片和营销素材。
 
-[官网](https://opencoworkai.github.io/open-codesign/) · [快速开始](#快速开始) · [更新日志](./CHANGELOG.md) · [最新发版](https://github.com/OpenCoworkAI/open-codesign/releases) · [社区讨论](https://github.com/OpenCoworkAI/open-codesign/discussions) · [对比 Claude Design](https://opencoworkai.github.io/open-codesign/claude-design-alternative) · [文档](https://opencoworkai.github.io/open-codesign/quickstart) · [参与贡献](./CONTRIBUTING.md) · [安全说明](./SECURITY.md)
+[官网](https://getdumont.ai/) · [快速开始](#快速开始) · [更新日志](./CHANGELOG.md) · [最新发版](https://github.com/DumontAI/dumont-design/releases) · [社区讨论](https://github.com/DumontAI/dumont-design/discussions) · [对比 Claude Design](https://getdumont.ai/claude-design-alternative) · [文档](https://getdumont.ai/quickstart) · [参与贡献](./CONTRIBUTING.md) · [安全说明](./SECURITY.md)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/product-hero.png" alt="Open CoDesign：左边是提示词，右边是实时生成的设计结果" width="1000" />
+  <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/product-hero.png" alt="Dumont Design：左边是提示词，右边是实时生成的设计结果" width="1000" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/OpenCoworkAI/open-codesign/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/OpenCoworkAI/open-codesign?label=release&color=c96442" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/DumontAI/dumont-design?label=release&color=c96442" /></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/actions"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/OpenCoworkAI/open-codesign/ci.yml?label=CI" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/OpenCoworkAI/open-codesign?style=social" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/actions"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/DumontAI/dumont-design/ci.yml?label=CI" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/DumontAI/dumont-design?style=social" /></a>
   <a href="#%E7%A4%BE%E7%BE%A4"><img alt="微信用户群" src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E7%94%A8%E6%88%B7%E7%BE%A4-07C160?logo=wechat&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/OpenCoworkAI/open-codesign/commits/main"><img alt="最近提交" src="https://img.shields.io/github/last-commit/OpenCoworkAI/open-codesign?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&color=40b4a1" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/pulse"><img alt="月提交量" src="https://img.shields.io/github/commit-activity/m/OpenCoworkAI/open-codesign?label=%E6%9C%88%E6%8F%90%E4%BA%A4" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/graphs/contributors"><img alt="贡献者" src="https://img.shields.io/github/contributors/OpenCoworkAI/open-codesign?label=%E8%B4%A1%E7%8C%AE%E8%80%85" /></a>
-  <a href="https://github.com/OpenCoworkAI/open-codesign/releases"><img alt="下载量" src="https://img.shields.io/github/downloads/OpenCoworkAI/open-codesign/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=6c5ce7" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/commits/main"><img alt="最近提交" src="https://img.shields.io/github/last-commit/DumontAI/dumont-design?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&color=40b4a1" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/pulse"><img alt="月提交量" src="https://img.shields.io/github/commit-activity/m/DumontAI/dumont-design?label=%E6%9C%88%E6%8F%90%E4%BA%A4" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/graphs/contributors"><img alt="贡献者" src="https://img.shields.io/github/contributors/DumontAI/dumont-design?label=%E8%B4%A1%E7%8C%AE%E8%80%85" /></a>
+  <a href="https://github.com/DumontAI/dumont-design/releases"><img alt="下载量" src="https://img.shields.io/github/downloads/DumontAI/dumont-design/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=6c5ce7" /></a>
 </p>
 
 <p align="center">
@@ -40,13 +40,13 @@
 - **v0.1.3** *（2026-04-21）* — 修复 Gemini `models/` 前缀 key · 修复 OpenAI 兼容中转 "instructions required" 报错 · 新增第三方中转 SSE 截断提示
 - **v0.1.2** *（2026-04-21）* — 发版流程 · Homebrew / winget / Scoop 打包清单
 
-[查看全部发版记录 →](https://github.com/OpenCoworkAI/open-codesign/releases) · [更新日志 →](./CHANGELOG.md)
+[查看全部发版记录 →](https://github.com/DumontAI/dumont-design/releases) · [更新日志 →](./CHANGELOG.md)
 
 ---
 
 ## 它是什么
 
-Open CoDesign 可以把一句自然语言提示词，直接变成一个完成度很高的 HTML 原型、幻灯片或者营销素材，而且整个过程都可以在你的电脑上完成。
+Dumont Design 可以把一句自然语言提示词，直接变成一个完成度很高的 HTML 原型、幻灯片或者营销素材，而且整个过程都可以在你的电脑上完成。
 
 它适合这样一类人：想要 AI 设计工具的速度，但不想被订阅制绑住，不想把工作流全丢到云端，也不想只能用某一家模型。你可以把它理解成一个更开放、更本地化的 Claude Design 替代方案：开源、桌面原生、支持自带 API Key，也支持多模型切换。
 
@@ -56,7 +56,7 @@ Open CoDesign 可以把一句自然语言提示词，直接变成一个完成度
 
 从一条空白提示词开始，Agent 会自己规划、生成、检查，然后交给你一个已经带有 hover 状态、tabs、empty states 等细节的完整结果：
 
-![从零开始生成设计](https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/demos/generate-from-scratch.gif)
+![从零开始生成设计](https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/demos/generate-from-scratch.gif)
 
 ---
 
@@ -69,11 +69,11 @@ Open CoDesign 可以把一句自然语言提示词，直接变成一个完成度
 
 ---
 
-## 为什么是 Open CoDesign？
+## 为什么是 Dumont Design？
 
-如果你想要 AI 设计工具的速度，但又不想把模型选择、数据和工作流都交给单一平台，Open CoDesign 会是一个更自由的选择。
+如果你想要 AI 设计工具的速度，但又不想把模型选择、数据和工作流都交给单一平台，Dumont Design 会是一个更自由的选择。
 
-| | **Open CoDesign** | Claude Design | v0 by Vercel | Lovable |
+| | **Dumont Design** | Claude Design | v0 by Vercel | Lovable |
 |---|:---:|:---:|:---:|:---:|
 | 开源 | ✅ MIT | ❌ 闭源 | ❌ 闭源 | ❌ 闭源 |
 | 桌面原生 | ✅ Electron | ❌ 仅 Web | ❌ 仅 Web | ❌ 仅 Web |
@@ -92,28 +92,28 @@ Open CoDesign 可以把一句自然语言提示词，直接变成一个完成度
 <table>
   <tr>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/comment-mode.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/comment-mode.png" alt="点击任意元素添加批注，让模型只修改局部区域" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/comment-mode.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/comment-mode.png" alt="点击任意元素添加批注，让模型只修改局部区域" />
       </a>
       <p><b>不用重写整段提示词。</b><br/>点一下元素、落一个批注，模型就只改这一块。</p>
     </td>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/tweaks-sliders.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/tweaks-sliders.png" alt="AI 自动生成可调参数面板" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/tweaks-sliders.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/tweaks-sliders.png" alt="AI 自动生成可调参数面板" />
       </a>
       <p><b>AI 自动生成可调参数。</b><br/>模型会把真正值得调的颜色、间距、字体等参数暴露出来，你可以直接拖动细调，不用重新来一轮。</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/hub-your-designs.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/hub-your-designs.png" alt="设计历史与最近生成结果" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/hub-your-designs.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/hub-your-designs.png" alt="设计历史与最近生成结果" />
       </a>
       <p><b>每次迭代都会留下来。</b><br/>设计结果会保存在本地，最近几个版本之间可以即时切换。</p>
     </td>
     <td width="50%">
-      <a href="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/agent-panel.png">
-        <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/screenshots/agent-panel.png" alt="实时 Agent 面板" />
+      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/agent-panel.png">
+        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/agent-panel.png" alt="实时 Agent 面板" />
       </a>
       <p><b>看着 Agent 干活。</b><br/>Todo、工具调用和实时进度都能看到，而且随时可以打断。</p>
     </td>
@@ -136,23 +136,23 @@ Open CoDesign 可以把一句自然语言提示词，直接变成一个完成度
 
 ```bash
 # Windows
-winget install OpenCoworkAI.OpenCoDesign
+winget install DumontAI.OpenCoDesign
 
 # macOS
-brew install --cask opencoworkai/tap/open-codesign
+brew install --cask opencoworkai/tap/dumont-design
 ```
 
-**或从 [GitHub Releases](https://github.com/OpenCoworkAI/open-codesign/releases) 直接下载安装包**（v0.1.x）：
+**或从 [GitHub Releases](https://github.com/DumontAI/dumont-design/releases) 直接下载安装包**（v0.1.x）：
 
 | 平台 | 文件 |
 |---|---|
-| macOS（Apple Silicon） | `open-codesign-*-arm64.dmg` |
-| macOS（Intel） | `open-codesign-*-x64.dmg` |
-| Windows（x64） | `open-codesign-*-x64-setup.exe` |
-| Windows（ARM64） | `open-codesign-*-arm64-setup.exe` |
-| Linux（x64，AppImage） | `open-codesign-*-x64.AppImage` |
-| Linux（x64，Debian/Ubuntu） | `open-codesign-*-x64.deb` |
-| Linux（x64，Fedora/RHEL） | `open-codesign-*-x64.rpm` |
+| macOS（Apple Silicon） | `dumont-design-*-arm64.dmg` |
+| macOS（Intel） | `dumont-design-*-x64.dmg` |
+| Windows（x64） | `dumont-design-*-x64-setup.exe` |
+| Windows（ARM64） | `dumont-design-*-arm64-setup.exe` |
+| Linux（x64，AppImage） | `dumont-design-*-x64.AppImage` |
+| Linux（x64，Debian/Ubuntu） | `dumont-design-*-x64.deb` |
+| Linux（x64，Fedora/RHEL） | `dumont-design-*-x64.rpm` |
 
 每个 release 都会附带 `SHA256SUMS.txt` 和 CycloneDX SBOM（`*-sbom.cdx.json`），方便你校验下载内容。
 
@@ -161,9 +161,9 @@ brew install --cask opencoworkai/tap/open-codesign
 
 | 管理器 | 命令 | 状态 |
 |---|---|---|
-| Scoop（Windows） | `scoop bucket add opencoworkai https://github.com/OpenCoworkAI/scoop-bucket && scoop install open-codesign` | 🟢 可用 |
+| Scoop（Windows） | `scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket && scoop install dumont-design` | 🟢 可用 |
 | Flathub（Linux） | `flatpak install flathub ai.opencowork.codesign` | ⏸ 延后到 v0.2（需要签名构建 + AppStream 元数据） |
-| Snap（Linux） | `snap install --dangerous open-codesign-*.snap` | 🟡 随 release 尽量附带，尚未接入 Snap Store |
+| Snap（Linux） | `snap install --dangerous dumont-design-*.snap` | 🟡 随 release 尽量附带，尚未接入 Snap Store |
 
 每次 tag push 后 CI 会把 SHA 自动写回 `packaging/`，winget PR 合并后后续版本会自动提 bump PR。下游镜像流程见各个 `packaging/*/README.md`。
 </details>
@@ -171,24 +171,24 @@ brew install --cask opencoworkai/tap/open-codesign
 > **v0.1 提示：** 当前安装包未签名。**macOS Sequoia 15+** 起，右键 → 打开 已不能绕过 Gatekeeper，即使在「系统设置 → 隐私与安全性」里点"仍要打开"也经常失败。最可靠的一行命令：
 >
 > ```sh
-> xattr -cr "/Applications/Open CoDesign.app"
+> xattr -cr "/Applications/Dumont Design.app"
 > ```
 >
-> 跑完直接双击打开即可。（0.1.x 旧版本装完后路径是 `/Applications/open-codesign.app`。）
+> 跑完直接双击打开即可。（0.1.x 旧版本装完后路径是 `/Applications/dumont-design.app`。）
 > **Windows**：SmartScreen → More info → Run anyway。
 >
 > 想要可验证构建可以自己从源码编译，见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
 ### 2. 添加 API Key
 
-首次启动时，Open CoDesign 会直接打开设置页。你可以粘贴任意支持的 provider key：
+首次启动时，Dumont Design 会直接打开设置页。你可以粘贴任意支持的 provider key：
 
 - Anthropic（`sk-ant-…`）
 - OpenAI（`sk-…`）
 - Google Gemini
 - 任意 OpenAI 兼容中继，比如 OpenRouter、SiliconFlow、本地 Ollama
 
-凭证会保存在 `~/.config/open-codesign/config.toml`（文件权限 0600，与 Claude Code、Codex、`gh` CLI 的做法一致）。除非你选择的模型提供商本身需要联网，请求内容不会额外离开你的机器。
+凭证会保存在 `~/.config/dumont-design/config.toml`（文件权限 0600，与 Claude Code、Codex、`gh` CLI 的做法一致）。除非你选择的模型提供商本身需要联网，请求内容不会额外离开你的机器。
 
 ### 3. 输入第一条提示词
 
@@ -200,13 +200,13 @@ brew install --cask opencoworkai/tap/open-codesign
 
 如果你已经在用 Claude Code 或 Codex，现有的 provider、model 和 API key 都可以一键导入，不用复制粘贴，也不用重新配一遍。
 
-![一键导入 Claude Code 或 Codex 配置](https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/demos/claude-code-import.gif)
+![一键导入 Claude Code 或 Codex 配置](https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/demos/claude-code-import.gif)
 
 ---
 
 ## 内置设计能力
 
-通用 AI 工具很容易产出“差不多就那样”的设计。Open CoDesign 内置了 **十二个设计技能模块**，包括幻灯片、仪表盘、落地页、SVG 图表、玻璃拟态、编辑风排版、Hero 区块、价格页、页脚、聊天界面、数据表格和日历，同时还有一层内置的设计约束，帮助模型更稳定地做出更讲究的排版、留白和配色。
+通用 AI 工具很容易产出“差不多就那样”的设计。Dumont Design 内置了 **十二个设计技能模块**，包括幻灯片、仪表盘、落地页、SVG 图表、玻璃拟态、编辑风排版、Hero 区块、价格页、页脚、聊天界面、数据表格和日历，同时还有一层内置的设计约束，帮助模型更稳定地做出更讲究的排版、留白和配色。
 
 每次生成时，这些能力都会自动参与。在模型真正开始写 CSS 之前，它会先判断当前需求适合哪些技能，并围绕布局意图、设计系统一致性和对比度做推理，从而让你用任意模型时，都更容易得到像样的设计结果。
 
@@ -258,10 +258,10 @@ brew install --cask opencoworkai/tap/open-codesign
 
 ### Next — v0.2.0（Agentic Design）
 
-预计一周左右发布。v0.2 会把 Open CoDesign 从一次性生成器升级成一个本地设计 agent，每个设计都有真实工作区：
+预计一周左右发布。v0.2 会把 Dumont Design 从一次性生成器升级成一个本地设计 agent，每个设计都有真实工作区：
 
 - **Design as session**：每个 design 都是一个 pi session，历史写入 JSONL，产物落在磁盘工作区
-- **带权限的 agent loop**：复用 pi 的 read、write、edit、bash、grep、find、ls，由 Open CoDesign 权限 UI 统一拦截
+- **带权限的 agent loop**：复用 pi 的 read、write、edit、bash、grep、find、ls，由 Dumont Design 权限 UI 统一拦截
 - **按需调用设计工具**：`ask`、`scaffold`、`skill`、`preview`、`gen_image`、`tweaks`、`todos`、`done`
 - **`DESIGN.md` 作为设计系统源文件**：品牌 token 和设计决策写成可编辑文件，而不是存在模型记忆里
 - **v0.1 迁移路径**：旧 SQLite 设计会迁移到真实工作区和 session history
@@ -276,13 +276,13 @@ brew install --cask opencoworkai/tap/open-codesign
 - 代码签名（Apple ID + Authenticode）+ 可选自动更新 — v0.5
 - Figma 图层导出 — 1.0 之后
 
-有想优先做的事？欢迎[开 issue](https://github.com/OpenCoworkAI/open-codesign/issues/new/choose) 或给已有的 issue 点个 👍，我们真的会看。
+有想优先做的事？欢迎[开 issue](https://github.com/DumontAI/dumont-design/issues/new/choose) 或给已有的 issue 点个 👍，我们真的会看。
 
 ---
 
 ## Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=OpenCoworkAI/open-codesign&type=Date)](https://star-history.com/#OpenCoworkAI/open-codesign&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=DumontAI/dumont-design&type=Date)](https://star-history.com/#DumontAI/dumont-design&Date)
 
 ---
 
@@ -294,21 +294,21 @@ brew install --cask opencoworkai/tap/open-codesign
 
 ## 社群
 
-Open CoDesign 在 [LINUX DO](https://linux.do/) 社区首发，感谢佬友们的反馈和建议。
+Dumont Design 在 [LINUX DO](https://linux.do/) 社区首发，感谢佬友们的反馈和建议。
 
-- **[GitHub Discussions](https://github.com/OpenCoworkAI/open-codesign/discussions)** — 在 [Show & Tell](https://github.com/OpenCoworkAI/open-codesign/discussions/categories/show-and-tell) 晒你生成的设计，[Q&A](https://github.com/OpenCoworkAI/open-codesign/discussions/categories/q-a) 提使用问题，[Ideas](https://github.com/OpenCoworkAI/open-codesign/discussions/categories/ideas) 提功能建议。
+- **[GitHub Discussions](https://github.com/DumontAI/dumont-design/discussions)** — 在 [Show & Tell](https://github.com/DumontAI/dumont-design/discussions/categories/show-and-tell) 晒你生成的设计，[Q&A](https://github.com/DumontAI/dumont-design/discussions/categories/q-a) 提使用问题，[Ideas](https://github.com/DumontAI/dumont-design/discussions/categories/ideas) 提功能建议。
 - **[LINUX DO](https://linux.do/)** — 中文讨论、使用心得、反馈（首发社区）。
-- **GitHub Issues** — [可复现的 bug 报告](https://github.com/OpenCoworkAI/open-codesign/issues)。
+- **GitHub Issues** — [可复现的 bug 报告](https://github.com/DumontAI/dumont-design/issues)。
 
 中文用户交流群（微信）：
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenCoworkAI/open-codesign/main/website/public/community/wechat-group.jpg" alt="Open CoDesign 用户交流群微信二维码" width="260" />
+  <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/community/wechat-group.jpg" alt="Dumont Design 用户交流群微信二维码" width="260" />
 </p>
 
-> ⚠️ 微信群二维码每 7 天自动失效（当前截至 **5 月 4 日** 有效）。扫码失败请到 [GitHub Issues](https://github.com/OpenCoworkAI/open-codesign/issues) 留言，我们会更新这里的图片。
+> ⚠️ 微信群二维码每 7 天自动失效（当前截至 **5 月 4 日** 有效）。扫码失败请到 [GitHub Issues](https://github.com/DumontAI/dumont-design/issues) 留言，我们会更新这里的图片。
 
-英文或异步讨论：[GitHub Issues](https://github.com/OpenCoworkAI/open-codesign/issues) · 安全问题：[SECURITY.md](./SECURITY.md)。
+英文或异步讨论：[GitHub Issues](https://github.com/DumontAI/dumont-design/issues) · 安全问题：[SECURITY.md](./SECURITY.md)。
 
 ## 参与贡献
 
@@ -320,14 +320,14 @@ MIT。你可以 fork、发布、商用。第三方依赖相关声明保留在 [N
 
 ## 如何引用这个项目
 
-如果你在论文、文章或产品对比中引用 Open CoDesign，可以使用下面的格式：
+如果你在论文、文章或产品对比中引用 Dumont Design，可以使用下面的格式：
 
 ```bibtex
 @misc{open_codesign_github,
-  author       = {OpenCoworkAI Contributors},
-  title        = {Open CoDesign: An Open-Source Desktop AI Design Tool},
+  author       = {DumontAI Contributors},
+  title        = {Dumont Design: An Open-Source Desktop AI Design Tool},
   year         = {2026},
-  howpublished = {\url{https://github.com/OpenCoworkAI/open-codesign}},
+  howpublished = {\url{https://github.com/DumontAI/dumont-design}},
   note         = {GitHub repository}
 }
 ````

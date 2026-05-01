@@ -1,5 +1,5 @@
 ---
-'@open-codesign/desktop': minor
+'@dumont-design/desktop': minor
 ---
 
 feat: boot-phase failure fallback + 24h fingerprint dedup

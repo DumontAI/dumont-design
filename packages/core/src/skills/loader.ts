@@ -262,7 +262,7 @@ export async function loadSkillsFromDir(
 
 export interface LoadAllSkillsOptions {
   builtinDir: string;
-  /** ~/.config/open-codesign/skills */
+  /** ~/.config/dumont-design/skills */
   userDir?: string | undefined;
   /** <project>/.codesign/skills */
   projectDir?: string | undefined;

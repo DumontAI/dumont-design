@@ -873,13 +873,13 @@ export async function generateViaAgent(
       ? async () => {
           try {
             const key = await input.getApiKey?.();
-            return key && key.length > 0 ? key : input.apiKey || 'open-codesign-keyless';
+            return key && key.length > 0 ? key : input.apiKey || 'dumont-design-keyless';
           } catch (err) {
             capturedGetApiKeyError = err;
             throw err;
           }
         }
-      : () => input.apiKey || 'open-codesign-keyless',
+      : () => input.apiKey || 'dumont-design-keyless',
   });
 
   if (deps.onEvent) {
@@ -910,7 +910,7 @@ export async function generateViaAgent(
   // whether the failed attempt produced any such artefact and, if so, mark the
   // error as non-retryable.
   const isFirstTurn = input.history.length === 0;
-  const RETRY_BLOCKED = Symbol.for('open-codesign.retry.blocked');
+  const RETRY_BLOCKED = Symbol.for('dumont-design.retry.blocked');
   type RetryBlockedError = Error & { [RETRY_BLOCKED]?: true };
   const sendOnce = async (): Promise<void> => {
     const preLen = agent.state.messages.length;
