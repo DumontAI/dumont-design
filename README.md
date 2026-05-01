@@ -1,365 +1,117 @@
 # Dumont Design
 
-**简体中文**: [README.zh-CN.md](./README.zh-CN.md)
+> AI design tool for Dumont Inc. — prompt to prototype, slides, PDF.  
+> Local-first · BYOK · multi-model · runs on your Mac.
 
-> Your prompts. Your model. Your laptop.
->
-> Turn prompts into polished artifacts — locally, openly, and with whichever model you already pay for.
-
-[Website](https://getdumont.ai/) · [Quickstart](#quickstart) · [What's new](https://github.com/DumontAI/dumont-design/releases) · [Changelog](./CHANGELOG.md) · [Discussions](https://github.com/DumontAI/dumont-design/discussions) · [Docs](https://getdumont.ai/quickstart) · [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md)
-
-**Open-source alternative to:** [Claude Design](https://getdumont.ai/claude-design-alternative) · [v0 by Vercel](https://getdumont.ai/v0-alternative) · [Lovable](https://getdumont.ai/lovable-alternative) · [Bolt.new](https://getdumont.ai/bolt-alternative) · [Figma AI](https://getdumont.ai/figma-ai-alternative)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/product-hero.png" alt="Dumont Design — prompt on the left, live artifact on the right" width="1000" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/DumontAI/dumont-design/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/DumontAI/dumont-design?label=release&color=c96442" /></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue" /></a>
-  <a href="https://github.com/DumontAI/dumont-design/actions"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/DumontAI/dumont-design/ci.yml?label=CI" /></a>
-  <a href="https://github.com/DumontAI/dumont-design/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/DumontAI/dumont-design?style=social" /></a>
-  <a href="#community"><img alt="WeChat Group" src="https://img.shields.io/badge/WeChat-Group-07C160?logo=wechat&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/DumontAI/dumont-design/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/DumontAI/dumont-design?label=last%20commit&color=40b4a1" /></a>
-  <a href="https://github.com/DumontAI/dumont-design/pulse"><img alt="Commit activity" src="https://img.shields.io/github/commit-activity/m/DumontAI/dumont-design?label=commits%2Fmonth" /></a>
-  <a href="https://github.com/DumontAI/dumont-design/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/DumontAI/dumont-design" /></a>
-  <a href="https://github.com/DumontAI/dumont-design/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/DumontAI/dumont-design/total?label=downloads&color=6c5ce7" /></a>
-</p>
-
-<p align="center">
-  <sub><code>claude-code</code> · <code>claude-design-alternative</code> · <code>v0-alternative</code> · <code>bolt-alternative</code> · <code>lovable-alternative</code> · <code>figma-alternative</code> · <code>ai-design</code> · <code>design-to-code</code> · <code>prompt-to-design</code> · <code>ai-prototyping</code> · <code>desktop-design-tool</code> · <code>byok</code> · <code>local-first</code> · <code>multi-model</code> · <code>electron</code></sub>
-</p>
+Forked from [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) (MIT).
 
 ---
 
-## What's new
+## Brand
 
-- **v0.2.0** *(in preparation, expected in about a week)* — Agentic Design: workspace-backed design sessions · permissioned file/tool loop · lazy skills and scaffolds · `DESIGN.md` design systems
-- **v0.1.4** *(2026-04-23)* — AI image generation · ChatGPT Plus/Codex subscription support · CLIProxyAPI one-click import · API config hardening
-- **v0.1.3** *(2026-04-21)* — Gemini `models/` prefix fix · OpenAI-compatible relay "instructions required" fix · third-party relay SSE-truncation hint
-- **v0.1.2** *(2026-04-21)* — Release pipeline · Homebrew / winget / Scoop packaging manifests
-
-[Full release history →](https://github.com/DumontAI/dumont-design/releases) · [Changelog →](./CHANGELOG.md)
-
----
-
-## What it is
-
-Turn a prompt into a polished prototype, slide deck, or marketing asset, locally, with the model you already use.
-
-**Dumont Design is the open-source Claude Design alternative** — built for people who want the speed of AI-native design tools without subscription lock-in, cloud-only workflows, or being forced onto a single provider. An MIT-licensed desktop app, local-first from day one, with BYOK for any model (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, Ollama, or any OpenAI-compatible endpoint). One-click import of your existing Claude Code or Codex API key gets you running in under 90 seconds.
+| Token | Value | Usage |
+|-------|-------|-------|
+| Navy | `#17355a` | Primary dark, headers, text |
+| Teal | `#41b8b0` | Accent, CTAs, interactive |
+| White | `#ffffff` | Text on dark, surfaces |
+| Black | `#000000` | Body text |
+| Heading font | DM Sans 600 | Titles and labels |
+| Body font | DM Sans 400 | Prose and UI |
+| Mono font | DM Mono 400 | Code, cost readouts |
 
 ---
 
-## See it generate
+## What it does
 
-From a blank prompt to a finished artifact, the agent plans, writes, self-checks, and ships something with hover states, tabs, and empty states already wired up:
+Turn a natural-language prompt into a polished artifact — locally, with the model you already use.
 
-![Generate a design from scratch](https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/demos/generate-from-scratch.gif)
-
----
-
-## Why people star it
-
-- **Runs on your laptop** — no mandatory cloud workspace
-- **Works with your model** — Claude, GPT, Gemini, Ollama, OpenRouter, and more
-- **Exports real files** — HTML, PDF, PPTX, ZIP, Markdown
-- **Shows its work** — live agent activity, visible tool calls, interruptible generation
-
----
-
-## Why Dumont Design?
-
-Open source, desktop-native, and built for people who do not want their design workflow locked to one model or one cloud.
-
-| | **Dumont Design** | Claude Design | v0 by Vercel | Lovable |
-|---|:---:|:---:|:---:|:---:|
-| Open source | ✅ MIT | ❌ Closed | ❌ Closed | ❌ Closed |
-| Desktop native | ✅ Electron | ❌ Web only | ❌ Web only | ❌ Web only |
-| Bring your own key | ✅ Any provider | ❌ Anthropic only | ❌ Vercel only | ⚠️ Limited |
-| Local / offline | ✅ Fully local app | ❌ Cloud | ❌ Cloud | ❌ Cloud |
-| Models | ✅ 20+ (Claude, GPT, Gemini, Ollama…) | Claude only | GPT-4o | Multi-LLM |
-| Version history | ✅ Local SQLite snapshots | ❌ | ❌ | ❌ |
-| Data privacy | ✅ On-device app state | ❌ Cloud-processed | ❌ Cloud | ❌ Cloud |
-| Editable export | ✅ HTML, PDF, PPTX, ZIP, Markdown | ⚠️ Limited | ⚠️ Limited | ⚠️ Limited |
-| Price | ✅ Free app, token cost only | 💳 Subscription | 💳 Subscription | 💳 Subscription |
-
----
-
-## Highlights
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/comment-mode.png">
-        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/comment-mode.png" alt="Click any element, leave a pin, let the model rewrite that region" />
-      </a>
-      <p><b>Comment, don’t retype.</b><br/>Click any element, drop a pin, and let the model rewrite only that region.</p>
-    </td>
-    <td width="50%">
-      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/tweaks-sliders.png">
-        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/tweaks-sliders.png" alt="AI-emitted tweaks panel with color pickers and RGB inputs" />
-      </a>
-      <p><b>AI-tuned sliders.</b><br/>The model surfaces the parameters worth tweaking, so you can refine color, spacing, and typography without another full prompt.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/hub-your-designs.png">
-        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/hub-your-designs.png" alt="Your Designs hub, filled with real generated artifacts" />
-      </a>
-      <p><b>Every iteration, kept.</b><br/>Designs are saved locally, with instant switching between recent versions.</p>
-    </td>
-    <td width="50%">
-      <a href="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/agent-panel.png">
-        <img src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/screenshots/agent-panel.png" alt="Live agent panel showing todos and streaming tool calls" />
-      </a>
-      <p><b>Watch the agent work.</b><br/>Todos, tool calls, and live progress stay visible and interruptible throughout generation.</p>
-    </td>
-  </tr>
-</table>
+- Prompt → interactive HTML prototype
+- Prompt → PDF-ready slide deck
+- Prompt → marketing asset
+- BYOK: Anthropic, OpenAI, Gemini, DeepSeek, Ollama, or any OpenAI-compatible endpoint
+- Local-first: no cloud account, no telemetry, data stays on your laptop
 
 ---
 
 ## Quickstart
 
-**Time to first artifact:** about 3 minutes
-
-**Requires:** one API key or local Ollama
-
-**Runs on:** macOS 12+ (Monterey or later), Windows 10+, Linux (glibc ≥ 2.31)
-
-### 1. Install
-
-**One-liner** (recommended):
-
 ```bash
-# Windows
-winget install DumontAI.OpenCoDesign
+# Clone and install
+git clone https://github.com/DumontAI/dumont-design.git
+cd dumont-design
+pnpm install
 
-# macOS
-brew install --cask opencoworkai/tap/dumont-design
+# Run in development
+pnpm dev
 ```
 
-**Or direct download** (v0.1.x) from [GitHub Releases](https://github.com/DumontAI/dumont-design/releases):
+### Configure with Ollama (local, zero-cost)
 
-| Platform | File |
-|---|---|
-| macOS (Apple Silicon) | `dumont-design-*-arm64.dmg` |
-| macOS (Intel) | `dumont-design-*-x64.dmg` |
-| Windows (x64) | `dumont-design-*-x64-setup.exe` |
-| Windows (ARM64) | `dumont-design-*-arm64-setup.exe` |
-| Linux (x64, AppImage) | `dumont-design-*-x64.AppImage` |
-| Linux (x64, Debian/Ubuntu) | `dumont-design-*-x64.deb` |
-| Linux (x64, Fedora/RHEL) | `dumont-design-*-x64.rpm` |
+1. Launch the app with `pnpm dev`
+2. Open Settings → Provider
+3. Select **Custom / OpenAI-compatible**
+4. Set base URL: `http://localhost:11434/v1`
+5. Set API key: `ollama`
+6. Set model: `gemma4:26b`
 
-Each release ships with `SHA256SUMS.txt` and a CycloneDX SBOM (`*-sbom.cdx.json`) so you can verify what you downloaded.
-
-<details>
-<summary><b>More package managers</b></summary>
-
-| Manager | Command | Status |
-|---|---|---|
-| Scoop (Windows) | `scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket && scoop install dumont-design` | 🟢 Live |
-| Flathub (Linux) | `flatpak install flathub ai.opencowork.codesign` | ⏸ Deferred to v0.2 (needs signed build + AppStream metadata) |
-| Snap (Linux) | `snap install --dangerous dumont-design-*.snap` | 🟡 Attached to releases best-effort; Snap Store publish not yet wired |
-
-After each tag push, CI auto-syncs SHAs back into `packaging/` and (once the winget PR merges) auto-opens downstream bumps. Every `packaging/*/README.md` documents its own mirror flow.
-</details>
-
-> **v0.1 note:** installers are unsigned. On **macOS Sequoia 15+** right-click → Open no longer bypasses Gatekeeper, and "Open Anyway" in System Settings often fails. Reliable one-liner:
->
-> ```sh
-> xattr -cr "/Applications/Dumont Design.app"
-> ```
->
-> Then double-click normally. (Older 0.1.x builds are installed as `/Applications/dumont-design.app`.)
-> On **Windows**: SmartScreen → More info → Run anyway.
->
-> Want a verified build? Compile from source — see [CONTRIBUTING.md](./CONTRIBUTING.md).
-
-### 2. Add your API key
-
-On first launch, Dumont Design opens the Settings page. Paste any supported provider key:
-
-- Anthropic (`sk-ant-…`)
-- OpenAI (`sk-…`)
-- Google Gemini
-- Any OpenAI-compatible relay (OpenRouter, SiliconFlow, local Ollama)
-
-Credentials stay in `~/.config/dumont-design/config.toml` (file mode 0600, same convention as Claude Code, Codex, and `gh` CLI). Nothing leaves your machine unless your chosen model provider requires it.
-
-### 3. Type your first prompt
-
-Pick one of **fifteen built-in demos** — landing page, dashboard, pitch slide, pricing, mobile app, chat UI, event calendar, blog article, receipt/invoice, portfolio, settings panel, and more — or describe your own. A sandboxed prototype appears in seconds.
+Config is stored at `~/.config/dumont-design/config.toml`.
 
 ---
 
-## Bring your stack
+## Build
 
-Already using Claude Code or Codex? Your providers, models, and API keys import in one click, with no copy-paste and no need to re-enter settings:
+```bash
+pnpm build          # build all packages + Electron app
+pnpm typecheck      # TypeScript type check
+pnpm test           # run all unit tests
+pnpm lint           # Biome lint
+pnpm lint:fix       # Biome lint + autofix
+```
 
-![Import from Claude Code or Codex in one click](https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/demos/claude-code-import.gif)
+### Development commands
 
----
-
-## Built-in taste
-
-Generic AI tools tend to produce generic output. Dumont Design ships with **twelve built-in design skill modules** — slide decks, dashboards, landing pages, SVG charts, glassmorphism, editorial typography, heroes, pricing, footers, chat UIs, data tables, and calendars — plus a built-in taste layer that steers the model toward considered typography, purposeful whitespace, and meaningful color.
-
-Every skill is available in every generation. Before the model writes a line of CSS, it selects the skills that fit the brief and reasons through layout intent, design-system coherence, and contrast, bringing higher-quality design behavior to whichever model you choose.
-
-Add a `SKILL.md` to any project to teach the model your own taste.
-
----
-
-## What you get
-
-### Models and providers
-- **Unified provider model** — Anthropic, OpenAI, Gemini, DeepSeek, OpenRouter, SiliconFlow, local Ollama, or any OpenAI-compatible relay; keyless (IP-allowlisted) proxies supported
-- **One-click import** from Claude Code and Codex configs — bring your existing providers, models, and keys in a single click
-- **Dynamic model picker** — every provider exposes its real model catalogue, not a hardcoded shortlist
-
-### Generation and editing
-- **Prompt → HTML or JSX/React component** prototype, rendered in a sandboxed iframe (vendored React 18 + Babel on-device)
-- **Fifteen built-in demos + twelve design skill modules** — ready-to-edit starting points for common design briefs
-- **Live agent panel** — watch tool calls stream in real time as the model edits files
-- **AI image generation** — opt-in bitmap assets for heroes, product shots, backgrounds, and illustrations
-- **AI-generated sliders** — the model emits the parameters worth tweaking (color, spacing, font)
-- **Comment mode** — click any element in the preview to drop a pin, leave a note, and let the model rewrite only that region
-- **Generation cancellation** — stop mid-stream without losing prior turns
-
-### Preview and workflow
-- **Phone / tablet / desktop preview** — true responsive frames, switch with one click
-- **Files panel** — inspect multi-file artifacts (HTML, CSS, JS) before export
-- **Instant design switching** — the last five designs keep their preview iframes alive, so Hub ↔ Workspace and sidebar navigation stay zero-delay
-- **Connection diagnostic panel** — one-click test for any provider, with actionable errors
-- **Per-generation token counter** — see exactly how many tokens each run cost in the sidebar
-- **Settings with four tabs** — Models, Appearance, Storage, and Advanced
-- **Light + dark themes**, **EN + 简体中文 UI** with live toggle
-
-### Export and packaging
-- **Five export formats** — HTML (inlined CSS), PDF (local Chrome), PPTX, ZIP, Markdown
-- **GitHub Release pipeline** — unsigned DMG (macOS), EXE (Windows), AppImage (Linux). Code-signing lands in v0.5 along with opt-in auto-update
+```bash
+pnpm dev            # start Electron in dev mode (hot reload)
+pnpm docs:dev       # start VitePress docs site
+pnpm changeset      # create a changeset for versioning
+```
 
 ---
 
-## Roadmap
+## Architecture
 
-Current release: v0.1.4. The next release theme is locked: **Agentic Design**.
+```text
+apps/
+  desktop/           # Electron shell — main process, renderer, preload
+packages/
+  core/              # Agent orchestration, prompts, design tools
+  providers/         # pi integration and provider compatibility shims
+  runtime/           # Sandbox renderer and preview runtime
+  ui/                # Dumont UI tokens and components
+  artifacts/         # Artifact schemas and bundle formats
+  exporters/         # PDF / PPTX / ZIP exporters (lazy-loaded)
+  templates/         # Built-in starter templates
+  shared/            # Shared types, utils, schemas
+  i18n/              # Internationalisation (en, zh-CN, pt-BR)
+website/             # VitePress documentation site
+```
 
-### Now — v0.1.4 shipped
-
-- **AI image generation** — opt-in bitmap assets through OpenAI image models or OpenRouter image models
-- **ChatGPT Plus / Codex subscription login** — one-click OAuth for users who do not want to paste an API key
-- **CLIProxyAPI one-click import** — auto-detect a running local proxy and bring it into Settings
-- **API config hardening** — clearer relay diagnostics for timeouts, SSE truncation, missing `/models`, and incompatible Messages APIs
-
-### Next — v0.2.0 (Agentic Design)
-
-Expected in about a week. v0.2 turns Dumont Design from a one-shot generator into a local design agent with a real workspace:
-
-- **Design as session** — every design is a pi session with JSONL history and a workspace folder on disk
-- **Permissioned agent loop** — pi built-ins for read, write, edit, bash, grep, find, and ls, gated by Dumont Design's permission UI
-- **Design tools on demand** — `ask`, `scaffold`, `skill`, `preview`, `gen_image`, `tweaks`, `todos`, and `done`
-- **`DESIGN.md` as shared memory** — brand tokens and design-system decisions become editable files, not model memory
-- **v0.1 migration path** — existing SQLite designs migrate into workspaces and session history
-
-### Later — v0.2.x and beyond
-
-- Renderer polish for the new `ask`, `preview`, tweaks, and process-management surfaces
-- Cost transparency — pre-generation estimate + weekly budget (per-generation token count already shipped)
-- Version snapshots + side-by-side diff
-- Three-style parallel exploration
-- Codebase → design system (token extraction)
-- Code-signing (Apple ID + Authenticode) + opt-in auto-update — v0.5
-- Figma layer export — post-1.0
-
-Have a different priority in mind? [Open an issue](https://github.com/DumontAI/dumont-design/issues/new/choose) or 👍 an existing one — we do read them.
+**Stack:** Electron · React 19 · Vite · Tailwind v4 · TypeScript (strict) · Zustand · Radix UI  
+**Build:** Turborepo · pnpm · Biome · Vitest · Playwright  
+**Agent runtime:** pi-coding-agent / pi-ai (BYOK, no bundled model)
 
 ---
 
-## Star History
+## Configuration
 
-<p align="center">
-  <a href="https://star-history.com/#DumontAI/dumont-design&Date">
-    <img
-      alt="Star History Chart"
-      src="https://api.star-history.com/image?repos=DumontAI/dumont-design&type=Date"
-      width="720"
-    />
-  </a>
-</p>
+Config lives at `~/.config/dumont-design/config.toml` (mode 0600 — keys stored locally, never uploaded).
+
+Logs on macOS: `~/Library/Logs/dumont-design/main.log`
 
 ---
-
-## Built on
-
-- Electron + React 19 + Vite 6 + Tailwind v4
-- `@mariozechner/pi-ai` and `pi-coding-agent` (model/provider and agent-loop primitives)
-- `better-sqlite3`, `electron-builder`
-
-## Reporting issues
-
-Found a bug or have a feature request?
-
-1. **Search** [existing issues](https://github.com/DumontAI/dumont-design/issues) first.
-2. **Generate a diagnostics bundle** — Settings → Storage → Export diagnostics (API keys and prompts are redacted automatically).
-3. **Open a new issue** using our [bug report](https://github.com/DumontAI/dumont-design/issues/new?template=bug_report.yml) or [feature request](https://github.com/DumontAI/dumont-design/issues/new?template=feature_request.yml) template.
-4. For security vulnerabilities, see [SECURITY.md](./SECURITY.md).
-
-## More from DumontAI 
-
-If you like Dumont Design, you may also want to check out our earlier project, [Open Cowork](https://github.com/DumontAI/open-cowork), an open-source AI agent desktop app for Windows and macOS with one-click install, multi-model support, sandbox isolation, and built-in skills.
-
-## Community
-
-Dumont Design first launched on the [LINUX DO](https://linux.do/) community — thanks to everyone there for the early feedback and discussion.
-
-- **[GitHub Discussions](https://github.com/DumontAI/dumont-design/discussions)** — share your designs in [Show & Tell](https://github.com/DumontAI/dumont-design/discussions/categories/show-and-tell), ask questions in [Q&A](https://github.com/DumontAI/dumont-design/discussions/categories/q-a), and propose features in [Ideas](https://github.com/DumontAI/dumont-design/discussions/categories/ideas).
-- **[LINUX DO](https://linux.do/)** — Chinese-speaking discussion, use tips, and feedback (primary community).
-- **GitHub Issues** — [bug reports and reproducible problems](https://github.com/DumontAI/dumont-design/issues).
-
-### WeChat group
-
-For Chinese-speaking users, we also keep a WeChat group for product updates, usage questions, and community discussion.
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/DumontAI/dumont-design/main/website/public/community/wechat-group.jpg"
-    alt="Dumont Design WeChat group QR code"
-    width="260"
-  />
-</p>
-
-> ⚠️ The WeChat QR code rotates every 7 days and is currently valid until **May 4**.
-> If the code has expired, please leave a message in [GitHub Issues](https://github.com/DumontAI/dumont-design/issues) and we will refresh the image in-repo.
-
-See also the Chinese README: [README.zh-CN.md#社群](./README.zh-CN.md#%E7%A4%BE%E7%BE%A4).
-
-## Contributing
-
-Read [CONTRIBUTING.md](./CONTRIBUTING.md). Open an issue before larger changes and run `pnpm lint && pnpm typecheck && pnpm test` before a PR.
 
 ## License
 
-MIT — fork it, ship it, sell it. Third-party notices remain in [NOTICE](./NOTICE).
-
-## Cite this project
-
-If you reference Dumont Design in a paper, article, or product comparison, please cite the repository as:
-
-```bibtex
-@misc{open_codesign_github,
-  author       = {DumontAI Contributors},
-  title        = {Dumont Design: An Open-Source Desktop AI Design Tool},
-  year         = {2026},
-  howpublished = {\url{https://github.com/DumontAI/dumont-design}},
-  note         = {GitHub repository}
-}
-````
-
-Or the machine-readable `CITATION.cff` at the repo root.
+MIT — see [LICENSE](./LICENSE).  
+Built on [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) by OpenCoworkAI Contributors.  
+Dumont Design modifications © 2026 Dumont Inc.

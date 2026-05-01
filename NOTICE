@@ -1,7 +1,10 @@
-open-codesign
-Copyright 2026 OpenCoworkAI Contributors
+Dumont Design
+Copyright 2026 Dumont Inc.
 
-This product includes software developed by:
+This product is a fork of Open CoDesign (https://github.com/OpenCoworkAI/open-codesign)
+Copyright 2026 OpenCoworkAI Contributors — MIT License
+
+This product also includes software developed by:
 - The pi-ai project (https://github.com/badlogic/pi-mono) — MIT License
 - The Electron project (https://www.electronjs.org/) — MIT License
 - The pptxgenjs project (https://github.com/gitbrent/PptxGenJS) — MIT License
