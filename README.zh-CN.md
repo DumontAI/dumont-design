@@ -139,7 +139,7 @@ Dumont Design 可以把一句自然语言提示词，直接变成一个完成度
 winget install DumontAI.OpenCoDesign
 
 # macOS
-brew install --cask opencoworkai/tap/dumont-design
+brew install --cask dumontai/tap/dumont-design
 ```
 
 **或从 [GitHub Releases](https://github.com/DumontAI/dumont-design/releases) 直接下载安装包**（v0.1.x）：
@@ -161,7 +161,7 @@ brew install --cask opencoworkai/tap/dumont-design
 
 | 管理器 | 命令 | 状态 |
 |---|---|---|
-| Scoop（Windows） | `scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket && scoop install dumont-design` | 🟢 可用 |
+| Scoop（Windows） | `scoop bucket add dumontai https://github.com/DumontAI/scoop-bucket && scoop install dumont-design` | 🟢 可用 |
 | Flathub（Linux） | `flatpak install flathub ai.opencowork.codesign` | ⏸ 延后到 v0.2（需要签名构建 + AppStream 元数据） |
 | Snap（Linux） | `snap install --dangerous dumont-design-*.snap` | 🟡 随 release 尽量附带，尚未接入 Snap Store |
 

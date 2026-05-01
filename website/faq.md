@@ -98,10 +98,10 @@ Fastest: use a package manager.
 winget install DumontAI.OpenCoDesign
 
 # macOS
-brew install --cask opencoworkai/tap/dumont-design
+brew install --cask dumontai/tap/dumont-design
 
 # Windows (alternative)
-scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket
+scoop bucket add dumontai https://github.com/DumontAI/scoop-bucket
 scoop install dumont-design
 ```
 

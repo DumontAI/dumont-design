@@ -2,7 +2,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vitepress';
 import rootPkg from '../../package.json' with { type: 'json' };
 
-const SITE_ORIGIN = 'https://opencoworkai.github.io';
+const SITE_ORIGIN = 'https://getdumont.ai';
 const SITE_BASE = '/dumont-design/';
 const SITE_URL = `${SITE_ORIGIN}${SITE_BASE}`;
 const OG_IMAGE = `${SITE_URL}og.svg`;

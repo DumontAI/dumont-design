@@ -13,10 +13,10 @@ description: 90 秒在 macOS / Windows / Linux 上跑通 Dumont Design，渲染�
 
 ```sh
 # macOS
-brew install --cask opencoworkai/tap/dumont-design
+brew install --cask dumontai/tap/dumont-design
 
 # Windows — Scoop
-scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket
+scoop bucket add dumontai https://github.com/DumontAI/scoop-bucket
 scoop install dumont-design
 
 # Windows — winget（等 microsoft/winget-pkgs#363055 合并）

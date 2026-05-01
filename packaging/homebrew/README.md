@@ -3,7 +3,7 @@
 Users install with:
 
 ```sh
-brew tap opencoworkai/tap
+brew tap dumontai/tap
 brew install --cask dumont-design
 ```
 

@@ -59,7 +59,7 @@ Release pipeline:
 
 ```bash
 winget install DumontAI.OpenCoDesign           # Windows
-brew install --cask opencoworkai/tap/dumont-design # macOS
+brew install --cask dumontai/tap/dumont-design # macOS
 ```
 
 Or direct download from [GitHub Releases](https://github.com/DumontAI/dumont-design/releases/tag/v0.1.4).

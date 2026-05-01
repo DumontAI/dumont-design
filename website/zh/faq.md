@@ -98,10 +98,10 @@ PDF 导出（依赖本机 Chrome）、PPTX 生成等重型功能首次使用时�
 winget install DumontAI.OpenCoDesign
 
 # macOS
-brew install --cask opencoworkai/tap/dumont-design
+brew install --cask dumontai/tap/dumont-design
 
 # Windows（备选）
-scoop bucket add opencoworkai https://github.com/DumontAI/scoop-bucket
+scoop bucket add dumontai https://github.com/DumontAI/scoop-bucket
 scoop install dumont-design
 ```
 
