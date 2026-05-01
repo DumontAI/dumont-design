@@ -37,8 +37,8 @@ export function Wordmark({ badge, size = 'md' }: WordmarkProps) {
             letterSpacing: '-0.03em',
           }}
         >
-          <span style={{ color: '#142d4c' }}>Open </span>
-          <span style={{ color: '#b5441a' }}>CoDesign</span>
+          <span style={{ color: '#17355a' }}>Dumont </span>
+          <span style={{ color: '#41b8b0' }}>Design</span>
         </span>
         {badge ? (
           <span
