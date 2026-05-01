@@ -14,15 +14,15 @@ importers:
       '@changesets/cli':
         specifier: ^2.27.11
         version: 2.31.0(@types/node@22.19.17)
+      '@dumont-design/core':
+        specifier: workspace:*
+        version: link:packages/core
+      '@dumont-design/shared':
+        specifier: workspace:*
+        version: link:packages/shared
       '@iarna/toml':
         specifier: ^2.2.5
         version: 2.2.5
-      '@open-codesign/core':
-        specifier: workspace:*
-        version: link:packages/core
-      '@open-codesign/shared':
-        specifier: workspace:*
-        version: link:packages/shared
       '@types/node':
         specifier: ^22.10.2
         version: 22.19.17
@@ -44,31 +44,31 @@ importers:
 
   apps/desktop:
     dependencies:
-      '@open-codesign/artifacts':
+      '@dumont-design/artifacts':
         specifier: workspace:*
         version: link:../../packages/artifacts
-      '@open-codesign/core':
+      '@dumont-design/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@open-codesign/exporters':
+      '@dumont-design/exporters':
         specifier: workspace:*
         version: link:../../packages/exporters
-      '@open-codesign/i18n':
+      '@dumont-design/i18n':
         specifier: workspace:*
         version: link:../../packages/i18n
-      '@open-codesign/providers':
+      '@dumont-design/providers':
         specifier: workspace:*
         version: link:../../packages/providers
-      '@open-codesign/runtime':
+      '@dumont-design/runtime':
         specifier: workspace:*
         version: link:../../packages/runtime
-      '@open-codesign/shared':
+      '@dumont-design/shared':
         specifier: workspace:*
         version: link:../../packages/shared
-      '@open-codesign/templates':
+      '@dumont-design/templates':
         specifier: workspace:*
         version: link:../../packages/templates
-      '@open-codesign/ui':
+      '@dumont-design/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       better-sqlite3:
@@ -153,7 +153,7 @@ importers:
 
   packages/artifacts:
     dependencies:
-      '@open-codesign/shared':
+      '@dumont-design/shared':
         specifier: workspace:*
         version: link:../shared
       zod:
@@ -169,21 +169,21 @@ importers:
 
   packages/core:
     dependencies:
+      '@dumont-design/artifacts':
+        specifier: workspace:*
+        version: link:../artifacts
+      '@dumont-design/providers':
+        specifier: workspace:*
+        version: link:../providers
+      '@dumont-design/shared':
+        specifier: workspace:*
+        version: link:../shared
       '@mariozechner/pi-agent-core':
         specifier: ^0.70.2
         version: 0.70.2(ws@8.20.0)(zod@3.25.76)
       '@mariozechner/pi-ai':
         specifier: ^0.70.2
         version: 0.70.2(ws@8.20.0)(zod@3.25.76)
-      '@open-codesign/artifacts':
-        specifier: workspace:*
-        version: link:../artifacts
-      '@open-codesign/providers':
-        specifier: workspace:*
-        version: link:../providers
-      '@open-codesign/shared':
-        specifier: workspace:*
-        version: link:../shared
       '@sinclair/typebox':
         specifier: ^0.34.49
         version: 0.34.49
@@ -197,7 +197,7 @@ importers:
 
   packages/exporters:
     dependencies:
-      '@open-codesign/shared':
+      '@dumont-design/shared':
         specifier: workspace:*
         version: link:../shared
       pptxgenjs:
@@ -229,7 +229,7 @@ importers:
         specifier: ^15.1.3
         version: 15.7.4(i18next@23.16.8)(react@19.2.5)(typescript@5.9.3)
     devDependencies:
-      '@open-codesign/shared':
+      '@dumont-design/shared':
         specifier: workspace:*
         version: link:../shared
       '@types/react':
@@ -247,12 +247,12 @@ importers:
 
   packages/providers:
     dependencies:
+      '@dumont-design/shared':
+        specifier: workspace:*
+        version: link:../shared
       '@mariozechner/pi-ai':
         specifier: ^0.70.2
         version: 0.70.2(ws@8.20.0)(zod@3.25.76)
-      '@open-codesign/shared':
-        specifier: workspace:*
-        version: link:../shared
     devDependencies:
       typescript:
         specifier: ^5.7.2
@@ -263,7 +263,7 @@ importers:
 
   packages/runtime:
     dependencies:
-      '@open-codesign/shared':
+      '@dumont-design/shared':
         specifier: workspace:*
         version: link:../shared
     devDependencies:
@@ -289,10 +289,10 @@ importers:
 
   packages/templates:
     dependencies:
-      '@open-codesign/i18n':
+      '@dumont-design/i18n':
         specifier: workspace:*
         version: link:../i18n
-      '@open-codesign/shared':
+      '@dumont-design/shared':
         specifier: workspace:*
         version: link:../shared
     devDependencies:
@@ -305,14 +305,11 @@ importers:
 
   packages/ui:
     dependencies:
-      '@fontsource-variable/fraunces':
+      '@fontsource/dm-mono':
+        specifier: ^5.1.0
+        version: 5.2.7
+      '@fontsource/dm-sans':
         specifier: ^5.1.1
-        version: 5.2.9
-      '@fontsource-variable/geist':
-        specifier: ^5.1.0
-        version: 5.2.8
-      '@fontsource-variable/jetbrains-mono':
-        specifier: ^5.1.0
         version: 5.2.8
     devDependencies:
       '@testing-library/react':
@@ -1319,14 +1316,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/fraunces@5.2.9':
-    resolution: {integrity: sha512-Y6IjunlN9Ni723np+GIgAaKzCDBrPRrqNi01TZxHs5wtHYROWFM9W6yiT+/gGwSjWIRD18oX17kD/BRWekc/Lw==}
+  '@fontsource/dm-mono@5.2.7':
+    resolution: {integrity: sha512-Ma1az2atTVgQWuOWwjuxx26p/6A6CU9HBNKq1CFV6YKpKhpswnf9ry9Ql4+T6bTZzkdtSfS6tjJvqZOljVzIFQ==}
 
-  '@fontsource-variable/geist@5.2.8':
-    resolution: {integrity: sha512-cJ6m9e+8MQ5dCYJsLylfZrgBh6KkG4bOLckB35Tr9J/EqdkEM6QllH5PxqP1dhTvFup+HtMRPuz9xOjxXJggxw==}
-
-  '@fontsource-variable/jetbrains-mono@5.2.8':
-    resolution: {integrity: sha512-WBA9elru6Jdp5df2mES55wuOO0WIrn3kpXnI4+W2ek5u3ZgLS9XS4gmIlcQhiZOWEKl95meYdvK7xI+ETLCq/Q==}
+  '@fontsource/dm-sans@5.2.8':
+    resolution: {integrity: sha512-tlovG42m9ESG28WiHpLq3F5umAlm64rv0RkqTbYowRn70e9OlRr5a3yTJhrhrY+k5lftR/OFJjPzOLQzk8EfCA==}
 
   '@google/genai@1.50.1':
     resolution: {integrity: sha512-YbkX7H9+1Pt8wOt7DDREy8XSoiL6fRDzZQRyaVBarFf8MR3zHGqVdvM4cLbDXqPhxqvegZShgfxb8kw9C7YhAQ==}
@@ -6029,11 +6023,9 @@ snapshots:
   '@esbuild/win32-x64@0.27.7':
     optional: true
 
-  '@fontsource-variable/fraunces@5.2.9': {}
+  '@fontsource/dm-mono@5.2.7': {}
 
-  '@fontsource-variable/geist@5.2.8': {}
-
-  '@fontsource-variable/jetbrains-mono@5.2.8': {}
+  '@fontsource/dm-sans@5.2.8': {}
 
   '@google/genai@1.50.1':
     dependencies:

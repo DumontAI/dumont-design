@@ -18,8 +18,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { isAbsolute, relative, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
-import * as TOML from '@iarna/toml';
 import { generate } from '@dumont-design/core';
+import * as TOML from '@iarna/toml';
 import { Parser } from 'acorn';
 
 interface SmokeModel {

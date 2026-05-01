@@ -4,9 +4,7 @@ import { isAllowedExternalUrl } from './open-external';
 describe('isAllowedExternalUrl', () => {
   it('accepts /issues/new URL (Report flow)', () => {
     expect(
-      isAllowedExternalUrl(
-        'https://github.com/DumontAI/dumont-design/issues/new?title=x&body=y',
-      ),
+      isAllowedExternalUrl('https://github.com/DumontAI/dumont-design/issues/new?title=x&body=y'),
     ).toBe(true);
   });
 
@@ -17,9 +15,9 @@ describe('isAllowedExternalUrl', () => {
   });
 
   it('rejects unrelated host', () => {
-    expect(
-      isAllowedExternalUrl('https://evil.example.com/DumontAI/dumont-design/issues/new'),
-    ).toBe(false);
+    expect(isAllowedExternalUrl('https://evil.example.com/DumontAI/dumont-design/issues/new')).toBe(
+      false,
+    );
   });
 
   it('rejects different repo path on github.com', () => {
@@ -27,12 +25,10 @@ describe('isAllowedExternalUrl', () => {
   });
 
   it('rejects non-https protocols', () => {
-    expect(isAllowedExternalUrl('http://github.com/DumontAI/dumont-design/issues/new')).toBe(
+    expect(isAllowedExternalUrl('http://github.com/DumontAI/dumont-design/issues/new')).toBe(false);
+    expect(isAllowedExternalUrl('file:///Users/attacker/DumontAI/dumont-design/issues/new')).toBe(
       false,
     );
-    expect(
-      isAllowedExternalUrl('file:///Users/attacker/DumontAI/dumont-design/issues/new'),
-    ).toBe(false);
   });
 
   it('rejects malformed URL strings', () => {
@@ -42,9 +38,7 @@ describe('isAllowedExternalUrl', () => {
 
   it('rejects repo root and other paths like /pulls', () => {
     expect(isAllowedExternalUrl('https://github.com/DumontAI/dumont-design')).toBe(false);
-    expect(isAllowedExternalUrl('https://github.com/DumontAI/dumont-design/pulls/1')).toBe(
-      false,
-    );
+    expect(isAllowedExternalUrl('https://github.com/DumontAI/dumont-design/pulls/1')).toBe(false);
   });
 
   it('does not accept a prefix-smuggled path like /issuesFAKE', () => {

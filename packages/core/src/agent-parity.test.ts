@@ -13,8 +13,8 @@
  * toggleable and Workstream C must not assume byte-identical canvas output.
  */
 
-import type { AgentEvent, AgentMessage, AgentOptions } from '@mariozechner/pi-agent-core';
 import type { ModelRef } from '@dumont-design/shared';
+import type { AgentEvent, AgentMessage, AgentOptions } from '@mariozechner/pi-agent-core';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const completeMock = vi.fn();
